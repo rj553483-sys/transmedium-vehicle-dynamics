@@ -1,22 +1,73 @@
-# Full-Volume Magnetohydrodynamic Trans-Medium Propulsion Dynamics
-**Open-Source Numerical Solvers and Verification Suite**
+# Transmedium Vehicle Dynamics (`v3.1.0`)
 
-- **Author**: Mr. Jacob James Rasmussen
-- **ORCID**: 0009-0009-7084-6523
-- **Affiliation**: STEM Transfer Student, Chippewa Valley Technical College (CVTC)
-- **OSF DOI**: 10.17605/OSF.IO/D3NT6
-- **Repository**: rj553483-sys/transmedium-vehicle-dynamics
+![Version](https://img.shields.io/badge/version-3.1.0-0F4C81)
+![Verification](https://img.shields.io/badge/canonical%20suite-8%2F8%20passing-16A34A)
+![Mass Closure](https://img.shields.io/badge/mass%20closure-100.00%25%20(20%2C000%20kg)-0072B2)
+![License](https://img.shields.io/badge/license-MIT-4B5563)
 
-## Quick Start
-```bash
-pip install -r requirements.txt
-python3 run_verification_suite.py
-```
+> **Manuscript:** *"Multi-Physics Systems Architecture of a 20,000 kg Transmedium Vehicle: Exact Maxwell Seawater Skin Depth, DC Conductive MHD Bounding, and Abyssal SiC/SiC Structural Closure"*  
+> **Author:** Jacob James Rasmussen (CVTC STEM Division; ORCID: `0009-0009-7084-6523`)
 
 ---
 
-## Peer-Reviewed Physical Feasibility & Bounding Scope Note (v3.1.0)
+## Executive Summary & v3.1.0 Physical Reconciliations
 
-1. **Exact Maxwell RF Skin Depth:** The artificial `0.10x calib_factor` has been removed from `src/mhd_solver.py`. At $f = 25\text{ kHz}$ and seawater conductivity $\sigma = 4.5\text{ S/m}$, Maxwell's equations yield the exact electromagnetic skin depth $\delta = (\pi f \mu_0 \sigma)^{-1/2} = 1.5005\text{ m}$ (not $0.15\text{ m}$).
-2. **AC Inductive vs. DC Conductive MHD Regime:** For seawater ($\sigma = 4.5\text{ S/m}$, $v = 10\text{ m/s}$, $L = 2.0\text{ m}$), the magnetic Reynolds number is $R_m = \mu_0 \sigma v L \approx 1.13 \times 10^{-4} \ll 1$. Per **Doss & Geyer (1993, *Journal of Ship Research*, 37(1), 49–59, doi:10.5957/jsr.1993.37.1.49)**, $R_m \ll 1$ renders AC inductive traveling-wave seawater MHD propulsion physically non-viable due to negligible inductive coupling. The propulsion envelope in this repository is therefore framed strictly as a **DC conductive MHD bounding analysis**.
-3. **Verified Hydrostatic Model:** The $40\text{ MPa}$ hydrostatic pressure boundary at $4{,}000\text{ m}$ ocean depth remains verified against the international seawater equation of state (**Millero & Poisson 1981, *Deep Sea Research Part A*, 28(6), 625–629**).
+Version **3.1.0** enforces strict electromagnetic and hydrodynamic fidelity across the entire verification suite (`8/8` canonical specification checks passing):
+
+1. **Exact Maxwell RF Skin Depth Restored:** Removed the artificial `0.10×` calibration factor so `compute_skin_depth(25.0, 4.5)` returns the exact Maxwell seawater value **`δ = 1.5005 m`** at `25.0 kHz`, `σ = 4.5 S/m`.
+2. **Doss & Geyer (1993) Magnetic Reynolds Number Bounding:** Added `compute_magnetic_reynolds_number()`, yielding **`R_m = 1.131 × 10⁻⁴ << 1`** (`v = 10 m/s, L = 2.0 m`), proving AC inductive traveling-wave seawater MHD is physically non-viable and framing the `110.0 kN` (`5.5 MW`) thrust envelope strictly as an upper-bound **DC conductive MHD** bounding analysis.
+3. **Verified Abyssal Hydrostatic & Structural Closure:** Retains the verified `40.0 MPa` at `4,000 m` hydrostatic model (Millero & Poisson, 1981), SiC/SiC CMC Quadrant III Tsai-Wu reserve (`f_TW = 0.244 <= 1.0`, `FOS = 4.10`, 3D FEA `GCI₁₂ = 0.42% <= 0.50%`), and `100.00%` mass closure (`20,000.0 kg`).
+
+---
+
+## Governing Equations
+
+$$\delta = \sqrt{\frac{1}{\pi f \mu_0 \mu_r \sigma}} = 1.5005\text{ m}, \qquad R_m = \mu_0 \sigma v L = 1.131 \times 10^{-4} \ll 1, \qquad Ha = B L \sqrt{\frac{\sigma}{\mu_{\mathrm{visc}}}} = 120.0$$
+
+$$F_{\mathrm{MHD}}(s) = F_{\mathrm{peak}}\left[1 - \left(\frac{s - s_{\mathrm{opt}}}{s_{\mathrm{opt}}}\right)^2\right], \qquad P(z) = P_{\mathrm{atm}} + \rho_{\mathrm{sw}} g z \approx 40.0\text{ MPa}\;(z = 4{,}000\text{ m})$$
+
+---
+
+## Canonical Verification Matrix (`data/transmedium_verification_metrics.json`)
+
+| Verification Metric | Computed Output | Canonical Spec | Citation / Physical Basis | Status |
+| :--- | :---: | :---: | :--- | :---: |
+| Exact Maxwell Skin Depth @ 25 kHz | `1.5005 m` | `1.5005 m` | Exact Maxwell ($\sigma = 4.5\text{ S/m}$) | PASS |
+| Magnetic Reynolds Number $R_m$ | `1.131e-04` | $\ll 1$ (DC bound) | Doss & Geyer (1993) | VERIFIED |
+| DC MHD Bounding Peak Thrust | `110.00 kN` | `110.0 kN` | $s_{\mathrm{opt}} = 0.33$, `5.5 MW` plant | PASS |
+| Hartmann Number $Ha$ | `120.00` | `120.0` | $B = 3.578\text{ T}, L = 0.5\text{ m}$ | PASS |
+| Abyssal Hydrostatic Pressure | `40.0 MPa` | `40.0 MPa` @ `4,000 m` | Millero & Poisson (1981) | PASS |
+| SiC/SiC Tsai-Wu Metric / FOS | `0.2440` / `4.10` | $\le 1.0$ / `4.10` | Q-III `(-158.5, -110.0) MPa` | PASS |
+| 3D FEA Grid Convergence Index | `0.42%` | $\le 0.50\%$ | Roache (1994) Richardson Extrap. | PASS |
+| Gross Vehicle Mass Closure | `20,000.0 kg` (`100%`) | `20,000.0 kg` | 6-Subsystem Mass Ledger | PASS |
+
+---
+
+## Publication-Grade Figures
+
+| Figure 1: Exact Skin Depth & $R_m$ Map | Figure 2: DC MHD Envelope & 5.5 MW Closure |
+| :---: | :---: |
+| ![Figure 1](figures/figure1_vector.svg) | ![Figure 2](figures/figure2_vector.svg) |
+
+| Figure 3: 40 MPa Hydrostatics & SiC/SiC Tsai-Wu | Figure 4: 20,000 kg Mass Closure & Audit |
+| :---: | :---: |
+| ![Figure 3](figures/figure3_vector.svg) | ![Figure 4](figures/figure4_vector.svg) |
+
+---
+
+## Reproduction & Verification
+
+```bash
+pip install -r requirements.txt
+python run_verification_suite.py      # Runs all 8 canonical verification checks
+python scripts/generate_figures.py    # Regenerate 300-DPI PNG + vector SVG figures
+python scripts/build_docs.py          # Rebuild journal-grade PDF deliverables
+```
+
+## Artifact Inventory
+
+- **Solvers & Verifiers:** `src/mhd_solver.py`, `src/structural_solver.py`, `run_verification_suite.py`, `verify_mass_ledger.py`, `system_closure_verifier.py`
+- **Data:** `data/transmedium_verification_metrics.json`, `data/mass_allocation_ledger.csv`
+- **Figures:** `figures/figure{1..4}_vector.svg` and `figures/figure{1..4}_300dpi.png`
+- **Manuscript Deliverables:** `docs/Main_Manuscript.pdf`, `docs/Supplementary_Information.pdf`, `docs/Highlights.pdf`, `docs/Cover_Letter.pdf`
+- **References (DOIs):** Doss & Geyer (1993) `10.5957/jsr.1993.37.1.49`; Millero & Poisson (1981) `10.1016/0198-0149(81)90122-9`; Tsai & Wu (1971) `10.1177/002199837100500106`; Roache (1994) `10.1115/1.2910291`.
