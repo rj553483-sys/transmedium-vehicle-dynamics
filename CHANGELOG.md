@@ -11,6 +11,13 @@
 
 ---
 
+### Figures & Document Builder Remediation (Lead Investigator Pass 2, 2026-12-24)
+- **`scripts/generate_figures.py`:** Removed the broken `compute_mhd_thrust` import (the script failed with `ImportError` at v4.0.0) and all pre-v4.0 hardcoded content (110 kN slip parabola, 5.5 MW `F = P/v` closure, `sigma = 4.5` S/m, incompressible-only 40.0 MPa, SiC/SiC envelope with `FOS = 1/f_TW = 4.10`). The script now plots directly from the live v4.0.0 `src.mhd_solver`, `src.structural_solver`, and `src.fsi_acoustic_solver` APIs, with deterministic SVG output (`svg.hashsalt = 'transmedium-v4'`, `Date`/`Creator` metadata suppressed).
+- **`figures/figure1..4_vector.svg`:** Regenerated from the v4.0.0 solvers: PSS-78 skin depth (1.4541 m at 25 kHz) and `Rm = 1.2043e-4`; 1D Faraday DC MHD channel thrust and efficiency curves with the Yamato-1 benchmark (8.00 kN, 5.59%) and REBCO concept point (40.00 kN Lorentz, 38.09 kN net); compressible abyssal hydrostatics (40.6619 MPa at 4,000 m); WWFE AS4/3501-6 Tsai-Wu envelope (`F12 < 0`, exact quadratic `FOS = 1.9208`); mass ledger and solver-computed verification margins.
+- **`scripts/build_docs.py`:** Replaced the v3.1.0 manuscript, supplementary, highlights, and cover-letter text (110 kN, FOS = 4.10, 40.0 MPa, 1.5005 m, 8/8 checks) with v4.0.0 content whose every number is computed at build time from the live solver APIs.
+- **`src/fsi_acoustic_solver.py`:** Added a package-level re-export of the remediated root-level `fsi_acoustic_solver.py` acoustic Mach-number utility.
+- **`data/manifest.json`:** Refreshed SHA-256 hashes and sizes; 38/38 tracked files verified.
+
 ## Peer-Reviewed Benchmark Dataset - 2026-12-24
 
 - Added `data/peer_benchmarks.json`: published reference values with citations and DOIs/URLs, including Standard Seawater (SP = 35) conductivity from the PSS-78 relations (4.29 S/m at 15 C, 4.79 S/m at 20 C, 5.31 S/m at 25 C), Yamato-1 MHD thruster and sea-trial data (NASA NTRS 19960000249; Motora et al. 1991), the Sutton-Graves Earth stagnation-heating constant (1.7415e-4 SI, output in W/m^2), NASA SiC/SiC in-plane tensile strengths, and World-Wide Failure Exercise carbon/epoxy lamina strengths.
