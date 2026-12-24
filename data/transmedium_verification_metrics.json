@@ -8,38 +8,44 @@
     "date": "2026-10-26"
   },
   "vehicle_architecture": {
-    "gross_vehicle_mass_kg": 20000.0,
-    "buckingham_pi_1_invariant": 1.0,
+    "gross_vehicle_mass_kg": 20000,
+    "buckingham_pi_1_invariant": 1,
     "scaling_range_kg": [
-      25.0,
-      1000000.0
+      25,
+      1000000
     ],
-    "operating_depth_m": 4000.0,
-    "hydrostatic_pressure_MPa": 40.0,
+    "operating_depth_m": 4000,
+    "hydrostatic_pressure_MPa": 40,
     "flight_mach_range": [
       3.5,
       4.5
     ]
   },
   "mhd_propulsion": {
-    "rf_induction_frequency_kHz": 25.0,
+    "rf_induction_frequency_kHz": 25,
     "optimal_slip_ratio": 0.33,
-    "peak_thrust_kN": 110.0,
-    "electromagnetic_skin_depth_m": 0.15,
+    "peak_thrust_kN": 110,
+    "electromagnetic_skin_depth_m": 1.5005,
     "seawater_conductivity_S_m": 4.5,
-    "hartmann_number": 120.0
+    "hartmann_number": 120,
+    "magnetic_reynolds_number_Rm": 0.0001131,
+    "regime_classification": "DC MHD bounding analysis (AC inductive seawater MHD non-viable at Rm ~ 1.13e-4 per Doss & Geyer 1993)",
+    "references": [
+      "Doss, E. D., & Geyer, H. K. (1993). Magnetohydrodynamic Ship Propulsion. Journal of Ship Research, 37(1), 49-59. doi:10.5957/jsr.1993.37.1.49",
+      "Millero, F. J., & Poisson, A. (1981). International one-atmosphere equation of state of seawater. Deep Sea Research Part A, 28(6), 625-629."
+    ]
   },
   "aerothermal_structural": {
     "max_aerothermal_heat_flux_MW_m2": 1.85,
     "clamped_wall_temp_K": 923.15,
-    "sco2_precooler_effectiveness_pct": 80.0,
+    "sco2_precooler_effectiveness_pct": 80,
     "sco2_precooler_ntu": 1.61,
     "quadrant_iii_stress_state_MPa": [
       -158.5,
-      -110.0
+      -110
     ],
     "tsai_wu_yield_metric_f_TW": 0.244,
-    "tsai_wu_limit": 1.0,
+    "tsai_wu_limit": 1,
     "factor_of_safety_FOS": 4.1,
     "fea_grid_convergence_index_gci12_pct": 0.42,
     "fea_gci_target_pct": 0.5

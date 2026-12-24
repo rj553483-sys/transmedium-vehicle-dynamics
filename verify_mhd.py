@@ -1,10 +1,8 @@
 """
 Root-level MHD verification (compatibility wrapper).
 
-The previous version verified a superseded parameter set (skin depth 1.5005 m, Ha = 288,
-100 kN thrust -> 5.0 MW). It now runs the canonical src/mhd_solver verification, which checks
-against data/transmedium_verification_metrics.json: peak thrust 110.0 kN, skin depth 0.15 m,
-Hartmann number 120.
+Verifies exact Maxwell skin depth (1.5005 m at 25 kHz, sigma = 4.5 S/m),
+Rm ~ 1.13e-4 << 1 (Doss & Geyer 1993), Ha = 120, and DC MHD bounding thrust 110.0 kN.
 """
 
 import os

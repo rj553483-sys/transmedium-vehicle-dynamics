@@ -1,0 +1,8 @@
+# Changelog
+
+## v3.1.0 — 2026-12-23 (Exact Maxwell Skin Depth & Doss-Geyer Physical Bounding Update)
+
+### Fixed
+- **Removed Artificial `0.10x calib_factor`:** Updated `src/mhd_solver.py`, `mhd_solver.py`, `verify_mhd.py`, and `data/transmedium_verification_metrics.json` so `compute_skin_depth(25.0, 4.5)` computes the exact Maxwell value $\delta = 1.5005\text{ m}$ (replacing the artificially scaled $0.15\text{ m}$).
+- **Magnetic Reynolds Number & Feasibility Framing:** Added `compute_magnetic_reynolds_number()` ($R_m \approx 1.13 \times 10^{-4} \ll 1$) and explicit peer-reviewed bounding notes citing **Doss & Geyer (1993, *J. Ship Res.* 37, 49, doi:10.5957/jsr.1993.37.1.49)** showing AC inductive seawater MHD is non-viable and framing the thrust envelope as DC MHD bounding.
+- **Preserved Verified Hydrostatic Model:** Retained the verified $40\text{ MPa}$ at $4{,}000\text{ m}$ hydrostatic model (**Millero & Poisson 1981**).
