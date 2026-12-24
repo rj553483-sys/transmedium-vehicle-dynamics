@@ -324,6 +324,14 @@
       "dataset_version": "v4.0.0",
       "data_tier": "code",
       "description": "Package-level re-export of the root-level fsi_acoustic_solver.py acoustic Mach number utility (Mackenzie 1981 sound speed)."
+    },
+    {
+      "path": "docs/Main_Manuscript.pdf",
+      "sha256": "fd180e654162365096355c22e8e24064254a8140a9c759822ecec1b76168da9d",
+      "bytes": 151681,
+      "dataset_version": "1.0.0",
+      "data_tier": "documentation",
+      "description": "Compiled main manuscript PDF with 4 embedded vector figures"
     }
   ]
 }
