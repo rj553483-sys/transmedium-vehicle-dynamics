@@ -68,6 +68,8 @@ python scripts/build_docs.py          # Rebuild journal-grade PDF deliverables
 
 - **Solvers & Verifiers:** `src/mhd_solver.py`, `src/structural_solver.py`, `run_verification_suite.py`, `verify_mass_ledger.py`, `system_closure_verifier.py`
 - **Data:** `data/transmedium_verification_metrics.json`, `data/mass_allocation_ledger.csv`
-- **Figures:** `figures/figure{1..4}_vector.svg` and `figures/figure{1..4}_300dpi.png`
-- **Manuscript Deliverables:** `docs/Main_Manuscript.pdf`, `docs/Supplementary_Information.pdf`, `docs/Highlights.pdf`, `docs/Cover_Letter.pdf`
+- **Figures:** `figures/figure{1..4}_vector.svg` (300-DPI PNGs `figures/figure{1..4}_300dpi.png` via `scripts/generate_figures.py`)
+- **Manuscript Deliverables:** `docs/Main_Manuscript.pdf`, `docs/Supplementary_Information.pdf`, `docs/Highlights.pdf`, `docs/Cover_Letter.pdf` (generated locally via `scripts/build_docs.py`; not tracked in git)
+
+> **Binary artifacts:** The repository tracks the vector SVG figures. The 300-DPI PNG figures and the `docs/*.pdf` manuscript deliverables are generated locally with the commands above (`scripts/build_docs.py` embeds the committed SVG figures) and are included in the accompanying release archive.
 - **References (DOIs):** Doss & Geyer (1993) `10.5957/jsr.1993.37.1.49`; Millero & Poisson (1981) `10.1016/0198-0149(81)90122-9`; Tsai & Wu (1971) `10.1177/002199837100500106`; Roache (1994) `10.1115/1.2910291`.
