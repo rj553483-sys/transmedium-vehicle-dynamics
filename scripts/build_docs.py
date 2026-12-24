@@ -41,6 +41,8 @@ def build_main_manuscript():
   <div class="keywords"><strong>Keywords:</strong> Transmedium vehicle; Seawater MHD bounding; Exact Maxwell skin depth; Magnetic Reynolds number; SiC/SiC CMC hull; Abyssal hydrostatics.</div>
 </div>
 
+<div class="abstract-box"><p><strong>Scope Statement (Pass 4, December 24, 2026):</strong> This document is a <strong>20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit</strong>. The Doss &amp; Geyer (1993) magnetic Reynolds number <em>R</em><sub>m</sub> = 1.131 &times; 10<sup>&minus;4</sup> &ll; 1 is a null result for AC inductive seawater MHD, and the 110.0 kN / 5.5 MW envelope is an upper-bound DC conductive MHD bounding calculation only. Legacy &ldquo;transmedium&rdquo; (air&ndash;sea transition) claims are not substantiated by the implemented models, which contain no aerodynamic, air&ndash;sea interface, slam-load, or electrolysis analysis. The canonical verification suite comprises exactly <strong>8 checks (8/8 passing)</strong>.</p></div>
+
 <h2>1. Introduction &amp; Electromagnetic Feasibility Reconciliation</h2>
 <p>Transmedium marine-aerospace vehicles must simultaneously satisfy abyssal external pressure loads (40 MPa at 4,000 m), severe mass budgets (<em>M</em><sub>0</sub> = 20,000 kg), and non-cavitating underwater propulsion. A critical physical pitfall in conceptual seawater MHD designs is overestimating inductive electromagnetic coupling in low-conductivity seawater (&sigma; &approx; 4.5 S/m). In v3.1.0, we eliminate an artificial 0.10&times; skin-depth scaling factor and explicitly anchor the propulsion model to exact Maxwell electrodynamics and the seminal seawater MHD feasibility bounds established by Doss &amp; Geyer (1993).</p>
 

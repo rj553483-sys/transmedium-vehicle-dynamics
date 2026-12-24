@@ -1,5 +1,11 @@
 # Changelog
 
+## Pass 4 — 2026-12-24 (Scope Reconciliation)
+
+- Added a Scope Statement to `README.md` and `scripts/build_docs.py` separating the 20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit from legacy transmedium (air–sea transition) claims.
+- Confirmed the canonical verification count is 8/8 (`run_verification_suite.py`, also run by CI).
+
+
 ## v3.1.0 — 2026-12-23 (Exact Maxwell Skin Depth & Doss-Geyer Physical Bounding Update)
 
 ### Fixed

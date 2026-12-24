@@ -10,6 +10,19 @@
 
 ---
 
+## Scope Statement (Pass 4, 2026-12-24)
+
+This repository is a **20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit**. Its verified content is:
+
+- the exact Maxwell seawater skin depth (`δ = 1.5005 m` at 25 kHz, `σ = 4.5 S/m`);
+- the Doss & Geyer (1993) magnetic Reynolds number (`R_m = 1.131 × 10⁻⁴ << 1`), which is a **null result for AC inductive seawater MHD**: inductive traveling-wave coupling in seawater is not viable;
+- the `110.0 kN` / `5.5 MW` envelope, reported only as an upper-bound **DC conductive** MHD bounding calculation, not as demonstrated propulsion;
+- the abyssal hydrostatic (`40.0 MPa` at `4,000 m`), SiC/SiC Tsai-Wu, and `20,000.0 kg` mass-closure checks.
+
+Legacy "transmedium" (air–sea transition) claims in the repository title and manuscript title are **not** substantiated by the code: no aerodynamic, air–sea interface, slam-load, electrolysis, or transition-dynamics model is implemented or verified. Read every "transmedium" reference as a label for this marine bounding audit only.
+
+**Verification count:** the canonical suite `run_verification_suite.py` executes exactly **8 checks**, and CI (`.github/workflows/python-test.yml`) runs the same suite: **8/8 passing**.
+
 ## Executive Summary & v3.1.0 Physical Reconciliations
 
 Version **3.1.0** enforces strict electromagnetic and hydrodynamic fidelity across the entire verification suite (`8/8` canonical specification checks passing):
