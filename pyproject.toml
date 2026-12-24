@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "transmedium-vehicle-dynamics"
-version = "3.1.0"
-description = "20,000 kg marine / seawater DC MHD bounding and null-result audit"
+version = "4.0.0"
+description = "20,000 kg marine seawater DC MHD channel propulsion, AC null-result, and composite structural audit"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -24,6 +24,4 @@ dependencies = [
 packages = ["src"]
 
 [tool.pytest.ini_options]
-# "python -m pytest" puts the repository root on sys.path, so "src" imports resolve
-# without PYTHONPATH. CI baseline: Python 3.12.
 testpaths = ["tests"]

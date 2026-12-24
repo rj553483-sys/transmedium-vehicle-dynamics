@@ -23,16 +23,16 @@
   "files": [
     {
       "path": "data/transmedium_verification_metrics.json",
-      "sha256": "030e715d19279e45cba563986b2ae8254fbc5277c3012cf713642aa1962ae796",
-      "bytes": 1951,
+      "sha256": "2376c450d1892728f688d27cf4ad469d27b7c14e811668818f962defbf755365",
+      "bytes": 3306,
       "dataset_version": "v3.1.0",
       "data_tier": "summary",
       "description": "Canonical verification metrics checked by run_verification_suite.py (8 checks)."
     },
     {
       "path": "data/mass_allocation_ledger.csv",
-      "sha256": "78e489d8a5f982beab2de6e047e3c0b659fba26939f462bd0ed31f19e6324752",
-      "bytes": 359,
+      "sha256": "07c79f24b7ad9bf79e3d5cfd7e2ee6825bbf0d981e7d850cfdf58153fc85d78c",
+      "bytes": 392,
       "dataset_version": "v3.1.0",
       "data_tier": "summary",
       "description": "Subsystem mass allocation ledger (20,000 kg closure)."
@@ -55,8 +55,8 @@
     },
     {
       "path": ".github/workflows/python-test.yml",
-      "sha256": "f4f7929df97962c56d5af9f45c560138e7afd10e52470d1db7611fc928f04f23",
-      "bytes": 764,
+      "sha256": "498bafe6885dacb62ce47c9b2ba62f0af4b38eed6497712c9a548c3db2ac7f41",
+      "bytes": 811,
       "dataset_version": "CI workflow",
       "data_tier": "documentation",
       "description": "GitHub Actions CI workflow."
@@ -71,15 +71,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "ae8057956b2a3b70a36fcb576abf0964eec3eac88f83f3d41211e9b77b26cf89",
-      "bytes": 4308,
+      "sha256": "144c3dd02752f65db6394506de06d665581c0a267ad419424c84bdf1cca6caa0",
+      "bytes": 6865,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository changelog."
     },
     {
       "path": "CITATION.cff",
-      "sha256": "5d0ebf5f69b47da9bae179b9849b8c4b5a13e5bc98d6f87c2f84f2d57a345fc7",
+      "sha256": "a5f416f4de3585139b36471fd04509ef4acb117c472a8d7ed914d9a0e142ba15",
       "bytes": 610,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
@@ -111,8 +111,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ca512b652ff383c7ab9fdb705886fe8812da1375e0a175802558af6edfe4e5f8",
-      "bytes": 7683,
+      "sha256": "354c7121063c8f412b32cf896749f9e697e369316c325e765ac75a5fcd4f19c2",
+      "bytes": 7444,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository README."
@@ -151,32 +151,32 @@
     },
     {
       "path": "fsi_acoustic_solver.py",
-      "sha256": "71991bdd2aab6db8aaa9d4002ad926b5c5423541165e71ddb853d4bff11fa2f4",
-      "bytes": 249,
+      "sha256": "f3b7e8f056ee4eafdb559fa9d994fec497fe06ce6fa731ec687aa5e50f7c58c0",
+      "bytes": 813,
       "dataset_version": "legacy root-level script",
       "data_tier": "code",
       "description": "Small root-level fluid-structure/acoustic script; not referenced by the canonical 8-check verification suite."
     },
     {
       "path": "mhd_solver.py",
-      "sha256": "dbb2ceabc9cb4dfdb86792582432c50c83d7b715ba0fb6e560ba6f1dc646a21f",
-      "bytes": 1295,
+      "sha256": "654d3b5cd52bc75a0a7c049da751fceba3310724e35dbfab741b5666c142a0f1",
+      "bytes": 1580,
       "dataset_version": "root-level compatibility module",
       "data_tier": "code",
       "description": "Root-level MHD compatibility module delegating to src/mhd_solver.py."
     },
     {
       "path": "pyproject.toml",
-      "sha256": "950da4b57560664558331cd4cdf9d5e93f5d7104a6cf50ec9056e340cf95bb43",
-      "bytes": 753,
+      "sha256": "7dbe1d142a487e16478e4f3b3e1c8800139fbeaa34711b9579c8c4e6193fa66d",
+      "bytes": 655,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Python packaging configuration."
     },
     {
       "path": "references.bib",
-      "sha256": "6631647be03dc04f311c6181da4795156e4b2a902662c049425d56376222e4e4",
-      "bytes": 1204,
+      "sha256": "092042662c8768b9f7c6d60aa23fe1b0805902608997358132956f88d3eed013",
+      "bytes": 2541,
       "dataset_version": "repository bibliography",
       "data_tier": "metadata",
       "description": "BibTeX bibliography."
@@ -191,8 +191,8 @@
     },
     {
       "path": "run_verification_suite.py",
-      "sha256": "015ce68f33eb81f9780cb4ceb8652f0f742299c786978049763413b8f1dc03a4",
-      "bytes": 4428,
+      "sha256": "f4c7ef901a86134c5a6fe986551de1a38e9a0da6dd2caee60657e3afc87d8dd6",
+      "bytes": 5851,
       "dataset_version": "v3.1.0 canonical",
       "data_tier": "code",
       "description": "Canonical verification suite (8 checks), run by CI."
@@ -223,40 +223,40 @@
     },
     {
       "path": "src/__init__.py",
-      "sha256": "3097dce373c9a72d110d081adbed0f891d9fc78e44e8b14dd02f622f18451ae2",
-      "bytes": 82,
+      "sha256": "e89cb3454eaf336ca72abbab6e34534e74f986feba766a51382ebe6512667ed8",
+      "bytes": 126,
       "dataset_version": "package marker",
       "data_tier": "code",
       "description": "Solver package marker."
     },
     {
       "path": "src/mhd_solver.py",
-      "sha256": "719b30c25040f285d909e2e57dc4d54c7e361cbf9f975df09d5511716726a75d",
-      "bytes": 3741,
+      "sha256": "325e0a1398714cc4e5913807df1fcc6662d0b108989aad09981905d743f69c6c",
+      "bytes": 11434,
       "dataset_version": "v3.1.0 canonical",
       "data_tier": "code",
       "description": "Canonical seawater DC MHD bounding solver."
     },
     {
       "path": "src/structural_solver.py",
-      "sha256": "b964281434a49dc464761d539fc05b1fbae2e3251cd7d580f8a868d9ee73d79b",
-      "bytes": 2256,
+      "sha256": "5da8900d79794ea46b8ac74aed99b81ee18469a4a7e4ab392565517eda030962",
+      "bytes": 10026,
       "dataset_version": "v3.1.0 canonical",
       "data_tier": "code",
       "description": "Canonical anisotropic Tsai-Wu structural solver."
     },
     {
       "path": "structural_solver.py",
-      "sha256": "3c70918cd2e121f4f62eb0c831a878ec00a2937af496c1c6d15737ee6f21dd85",
-      "bytes": 948,
+      "sha256": "c9c251feb90d4e78f4c3060c795210cf84ceb00c9ae523179989a2460c398a80",
+      "bytes": 1164,
       "dataset_version": "root-level compatibility module",
       "data_tier": "code",
       "description": "Root-level structural compatibility module reconciled with data/transmedium_verification_metrics.json."
     },
     {
       "path": "system_closure_verifier.py",
-      "sha256": "69fbca02daa0800703ebd0931d8d758d959cf0da740e49e6bdbbc5e9543c15c1",
-      "bytes": 1153,
+      "sha256": "63773963c72fb92576ae55b08635ff674766183cab2e2a0a4c4eb563a5e661a2",
+      "bytes": 1223,
       "dataset_version": "v3.1.0",
       "data_tier": "code",
       "description": "System closure verifier."
@@ -271,16 +271,16 @@
     },
     {
       "path": "verify_mhd.py",
-      "sha256": "2a65e7cd37f557b3f69c0500c32f271370cc14a36d1f6670288fe4460228889b",
-      "bytes": 432,
+      "sha256": "bf2216e30d21ced9e1ec49fd2a4f3cf8495c994faed1ed8d6edb2e4046743a69",
+      "bytes": 487,
       "dataset_version": "root-level compatibility wrapper",
       "data_tier": "code",
       "description": "Root-level MHD verification compatibility wrapper."
     },
     {
       "path": "verify_structural.py",
-      "sha256": "678e53133d30317ec8401292ed1e19eec5ab4ba7f96f4b2a77bb4e547c8b6271",
-      "bytes": 547,
+      "sha256": "2706aefcbd72d471ca563e414bfeda31d9d6f47a418dd19dbe340a633335b2bc",
+      "bytes": 503,
       "dataset_version": "root-level compatibility wrapper",
       "data_tier": "code",
       "description": "Root-level structural verification compatibility wrapper."
@@ -295,19 +295,27 @@
     },
     {
       "path": "data/peer_benchmarks.json",
-      "sha256": "a5d34b7e8d48d5ac800e06b0ac4174f0b70a834cdf407d5084457218c6b3d0ea",
-      "bytes": 9996,
+      "sha256": "57d897117f6c04ac985c12698e06befe8cce965c8442889cc2352cd9ef043ffb",
+      "bytes": 10196,
       "dataset_version": "peer benchmarks 2026-12-24",
       "data_tier": "summary",
       "description": "Published reference values (seawater conductivity from PSS-78, Yamato-1 MHD thruster/sea-trial data, Sutton-Graves Earth constant, SiC/SiC and carbon/epoxy strengths) with citations and DOIs/URLs; checked by scripts/check_peer_benchmarks.py."
     },
     {
       "path": "scripts/check_peer_benchmarks.py",
-      "sha256": "c957ec4889ab2c6c4accd6758b621f7a83b490c161213980179a88e1e0171506",
-      "bytes": 8106,
+      "sha256": "2ee736b2b561f208ffe9fc4c8be5d88c7097be2b699c827506ccd7d09134fda4",
+      "bytes": 6242,
       "dataset_version": "peer benchmarks 2026-12-24",
       "data_tier": "code",
       "description": "Supplementary peer-benchmark consistency check, run by run_verification_suite.py after the 8 canonical checks."
+    },
+    {
+      "path": "tests/test_remediation.py",
+      "sha256": "88d22cc949eb3f900109e6dd4aa21425224aaf7572d42bf0abfa9a238bb68790",
+      "bytes": 3157,
+      "dataset_version": "v4.0.0",
+      "data_tier": "code",
+      "description": "Pytest unit and physical-invariant verification suite for v4.0.0 remediation."
     }
   ]
 }

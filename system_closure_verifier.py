@@ -1,18 +1,22 @@
 """
-System closure verifier.
+System closure verifier (v4.0.0).
 
-Canonical specification: data/transmedium_verification_metrics.json
-(gross_vehicle_mass_kg = 20000.0, peak_thrust_kN = 110.0). The previous version summed a
-superseded 2,000 kg mass list and used 100 kN thrust. Masses are now read from the canonical
-ledger data/mass_allocation_ledger.csv and propulsive power is F_peak * v with F_peak = 110 kN.
+Verifies 20,000.0 kg mass closure from data/mass_allocation_ledger.csv and
+computes real DC MHD electrical and mechanical propulsive power directly from
+the 1D Faraday channel model in src/mhd_solver.py (no hardcoded thrust constants).
 """
 
 import json
 import os
+import sys
 
 import pandas as pd
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+if REPO_ROOT not in sys.path:
+    sys.path.insert(0, REPO_ROOT)
+
+from src.mhd_solver import evaluate_rebco_design_point  # noqa: E402
 
 
 def _spec():
@@ -20,16 +24,16 @@ def _spec():
         return json.load(f)
 
 
-def verify_closure(v_m_s=50.0):
+def verify_closure():
     spec = _spec()
     ledger = pd.read_csv(os.path.join(REPO_ROOT, "data", "mass_allocation_ledger.csv"))
     total_mass = float(ledger["Mass_kg"].sum())
-    peak_thrust_n = float(spec["mhd_propulsion"]["peak_thrust_kN"]) * 1e3
-    power_mw = (peak_thrust_n * v_m_s) / 1e6
+    rebco = evaluate_rebco_design_point()
+    elec_power_mw = float(rebco["total_electrical_power_MW"])
     assert abs(total_mass - float(spec["vehicle_architecture"]["gross_vehicle_mass_kg"])) < 1e-6
-    return total_mass, power_mw
+    return total_mass, elec_power_mw
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     m, p = verify_closure()
-    print(f"Mass: {m} kg, Power: {p} MW")
+    print(f"Mass: {m:.1f} kg, DC MHD Electrical Power (2x 10 T thrusters): {p:.4f} MW")

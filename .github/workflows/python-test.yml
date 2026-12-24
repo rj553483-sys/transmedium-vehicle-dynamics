@@ -19,10 +19,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-      - name: Run verification and tests
+      - name: Run verification solvers, suite, and pytest
         run: |
           python -m src.mhd_solver
           python -m src.structural_solver
           python run_verification_suite.py
+          python -m pytest -v
       - name: Validate data/manifest.json (schema + SHA-256)
         run: python scripts/validate_manifest.py

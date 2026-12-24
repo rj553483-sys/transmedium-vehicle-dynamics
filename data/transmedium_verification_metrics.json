@@ -1,61 +1,87 @@
 {
   "package_metadata": {
-    "title": "Transmedium Hypersonic Seawater MHD Vehicle Physics: Unified Applied Engineering Specification and Bounding Analysis",
-    "version": "30.0",
-    "journal": "Acta Astronautica",
+    "title": "Marine Seawater DC MHD Propulsion Bounding & Composite Structural Audit",
+    "version": "4.0.0",
+    "status": "Tier 3 Bounding / Null-Result Engineering Audit",
     "author": "Jacob James Rasmussen",
     "orcid": "0009-0009-7084-6523",
-    "date": "2026-10-26"
+    "date": "2026-12-24"
   },
   "vehicle_architecture": {
     "gross_vehicle_mass_kg": 20000,
-    "buckingham_pi_1_invariant": 1,
-    "scaling_range_kg": [
-      25,
-      1000000
-    ],
     "operating_depth_m": 4000,
-    "hydrostatic_pressure_MPa": 40,
-    "flight_mach_range": [
-      3.5,
-      4.5
-    ]
+    "hydrostatic_pressure_incompressible_MPa": 40.3086,
+    "hydrostatic_pressure_compressible_MPa": 40.6619,
+    "seawater_surface_density_kg_m3": 1025,
+    "seawater_bulk_modulus_GPa": 2.34,
+    "standard_gravity_m_s2": 9.80665
   },
   "mhd_propulsion": {
     "rf_induction_frequency_kHz": 25,
-    "optimal_slip_ratio": 0.33,
-    "peak_thrust_kN": 110,
-    "electromagnetic_skin_depth_m": 1.5005,
-    "seawater_conductivity_S_m": 4.5,
-    "hartmann_number": 120,
-    "magnetic_reynolds_number_Rm": 0.0001131,
-    "regime_classification": "DC MHD bounding analysis (AC inductive seawater MHD non-viable at Rm ~ 1.13e-4 per Doss & Geyer 1993)",
+    "seawater_conductivity_20C_SP35_S_m": 4.7918,
+    "seawater_dynamic_viscosity_20C_Pa_s": 0.00108,
+    "electromagnetic_skin_depth_m": 1.4541,
+    "magnetic_reynolds_number_Rm": 0.00012043,
+    "regime_classification": "1D Faraday DC conductive seawater MHD channel model; AC inductive seawater MHD null result at Rm = 1.204e-4 << 1 (Doss & Geyer 1993)",
+    "yamato1_benchmark": {
+      "B_Tesla": 4,
+      "current_A": 2000,
+      "n_thrusters": 2,
+      "lorentz_thrust_per_thruster_N": 4000,
+      "total_lorentz_thrust_kN": 8,
+      "total_net_thrust_kN": 7.7225,
+      "ideal_em_efficiency": 0.05586,
+      "overall_duct_efficiency": 0.05392,
+      "total_electrical_power_MW": 0.5894,
+      "hartmann_number": 66.61
+    },
+    "rebco_concept_design_point": {
+      "B_Tesla": 10,
+      "current_A": 4000,
+      "flow_velocity_m_s": 10,
+      "n_thrusters": 2,
+      "total_lorentz_thrust_kN": 40,
+      "total_net_thrust_kN": 38.0856,
+      "ideal_em_efficiency": 0.19328,
+      "overall_duct_efficiency": 0.18403,
+      "total_electrical_power_MW": 2.0695,
+      "hartmann_number": 166.52
+    },
     "references": [
-      "Doss, E. D., & Geyer, H. K. (1993). Magnetohydrodynamic Ship Propulsion. Journal of Ship Research, 37(1), 49-59. doi:10.5957/jsr.1993.37.1.49",
-      "Millero, F. J., & Poisson, A. (1981). International one-atmosphere equation of state of seawater. Deep Sea Research Part A, 28(6), 625-629."
+      "Doss, E. D., & Geyer, H. K. (1993). MHD Seawater Propulsion. Journal of Ship Research, 37(1), 49-57. doi:10.5957/jsr.1993.37.1.49",
+      "Sasakawa, Y., Takezawa, S., Sugawara, K., & Kyotani, Y. The Superconducting MHD-Propelled Ship YAMATO-I. Ship & Ocean Foundation, NASA NTRS 19960000249.",
+      "Lewis, E. L. (1980). The practical salinity scale 1978 and its antecedents. IEEE J. Oceanic Eng., 5(1), 3-8. doi:10.1109/joe.1980.1145448",
+      "Pawlowicz, R. (2008). Calculating the conductivity of natural waters. Limnol. Oceanogr. Methods, 6, 489-501. doi:10.4319/lom.2008.6.489"
     ]
   },
-  "aerothermal_structural": {
-    "max_aerothermal_heat_flux_MW_m2": 1.85,
-    "clamped_wall_temp_K": 923.15,
-    "sco2_precooler_effectiveness_pct": 80,
-    "sco2_precooler_ntu": 1.61,
+  "structural_composite": {
+    "material": "AS4_3501_6",
+    "material_citation": "Soden, Hinton & Kaddour (1998), Compos. Sci. Technol. 58(7), 1011-1022, doi:10.1016/S0266-3538(98)00078-5",
+    "lamina_strengths_MPa": {
+      "XT": 1950,
+      "XC": 1480,
+      "YT": 48,
+      "YC": 200,
+      "S12": 79
+    },
+    "tsai_wu_coefficients": {
+      "F1": -0.0001628551628551629,
+      "F2": 0.01583333333333333,
+      "F11": 3.465003465003465e-7,
+      "F22": 0.00010416666666666667,
+      "F66": 0.0001602307322544464,
+      "F12": -0.0000030039052121274607,
+      "f12_star": -0.5
+    },
     "quadrant_iii_stress_state_MPa": [
       -158.5,
-      -110
+      -110,
+      0
     ],
-    "tsai_wu_yield_metric_f_TW": 0.244,
+    "tsai_wu_failure_index_f_TW": -0.5515,
     "tsai_wu_limit": 1,
-    "factor_of_safety_FOS": 4.1,
-    "fea_grid_convergence_index_gci12_pct": 0.42,
+    "exact_quadratic_factor_of_safety_FOS": 1.9208,
+    "fea_grid_convergence_index_gci12_pct": 0.3595,
     "fea_gci_target_pct": 0.5
-  },
-  "control_stability": {
-    "transition_lyapunov_eigenvalues": [
-      1.43,
-      2.06,
-      3.31
-    ],
-    "stability_status": "Exponentially Stable (ISS)"
   }
 }

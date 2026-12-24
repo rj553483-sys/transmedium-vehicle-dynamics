@@ -88,7 +88,7 @@
       "25C": 5.3071
     },
     "temperature_C_at_which_SP35_conductivity_equals_4p5_S_m": 17.1,
-    "repo_value_S_m": 4.5,
+    "repo_value_S_m": 4.7918,
     "sources": [
       "pss78",
       "pawlowicz2008"
@@ -141,7 +141,7 @@
       "nasa_tfaws2012",
       "fay_riddell1958"
     ],
-    "sutton_graves_k_earth_SI_for_W_cm2": 1.7415e-08
+    "sutton_graves_k_earth_SI_for_W_cm2": 1.7415e-8
   },
   "composite_strength_benchmarks": {
     "sic_sic_2d_woven_in_plane_tension_RT": {
@@ -205,15 +205,19 @@
       ]
     },
     "repo_tsai_wu_coefficients": {
-      "F1": 0.0003,
-      "F2": 0.0004,
-      "F11": 5e-06,
-      "F22": 9e-06,
-      "F12": 2.89868e-06,
-      "note": "Implied uniaxial strengths obtained by solving F_i = 1/X_t - 1/X_c and F_ii = 1/(X_t*X_c). No source for these coefficients or for SiC/SiC compressive strengths is cited in the repository."
+      "material": "AS4_3501_6 (WWFE; Soden, Hinton & Kaddour 1998)",
+      "F1": -0.0001628551628551629,
+      "F2": 0.01583333333333333,
+      "F11": 3.465003465003465e-7,
+      "F22": 0.00010416666666666667,
+      "F66": 0.0001602307322544464,
+      "F12": -0.0000030039052121274607,
+      "f12_star": -0.5,
+      "note": "Derived directly from cited WWFE AS4/3501-6 strengths (Soden et al. 1998) with F12 = -0.5*sqrt(F11*F22) < 0 and exact quadratic proportional safety factor."
     },
     "sources": [
       "tsai_wu1971"
     ]
-  }
+  },
+  "updated": "2026-12-24"
 }

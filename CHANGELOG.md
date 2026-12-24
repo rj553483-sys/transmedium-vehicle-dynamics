@@ -1,5 +1,16 @@
 # Changelog
 
+## v4.0.0 — 2026-12-24 (First-Principles Marine MHD, Hydrostatics & Composite Remediation)
+
+### Fixed & Replaced
+- **Seawater Conductivity (20 °C, SP = 35):** Replaced `4.5 S/m` (~17.1 °C) with PSS-78 Standard Seawater conductivity **`4.7918 S/m`** (Lewis 1980, *IEEE J. Oceanic Eng.* 5(1), 3–8; Pawlowicz 2008, *Limnol. Oceanogr. Methods* 6, 489–501), updating exact Maxwell skin depth at 25 kHz to `1.4541 m` and preserving the AC inductive seawater MHD null result at `Rm = 1.2043e-4 << 1`.
+- **1D Faraday DC Conductive MHD Channel Model:** Replaced the arbitrary `110 kN` slip parabola with first-principles Lorentz thrust ($T = I B d$), Joule dissipation ($P_J = I^2 / (\sigma A_e / d)$), ideal EM efficiency ($\eta_{\mathrm{elec}} = u / (u + I/(\sigma B A_e))$), Darcy–Weisbach duct friction, and Hartmann wall-layer drag, explicitly benchmarked against **Yamato-1** (`4 T, 2,000 A -> 4,000 N/thruster, 8.00 kN total, eta_elec = 5.59%`, NASA NTRS 19960000249) and **Doss & Geyer (1993, pp. 49–57)** (fixing the `49-59` page-range typo). Evaluated the 20-ton 10 T REBCO concept (`40.00 kN` Lorentz, `38.09 kN` net, `2.070 MW` electrical input, `eta_elec = 19.33%`).
+- **Compressible Abyssal Hydrostatics @ 4,000 m:** Replaced hardcoded `40.0 MPa` with explicit integration of $dP/dz = \rho(P)g$ ($\rho_0 = 1025\text{ kg/m}^3, g = 9.80665\text{ m/s}^2, K_{\mathrm{sw}} = 2.34\text{ GPa}$), yielding `40.6619 MPa` compressible (`40.3086 MPa` incompressible).
+- **Tsai–Wu Composite Failure & Exact Quadratic FOS:** Replaced uncited hard-coded coefficients and inverted `F12 = +2.90e-6` with cited **WWFE AS4/3501-6** strengths (Soden, Hinton & Kaddour 1998, *Compos. Sci. Technol.* 58(7), 1011–1022), corrected interaction term `F12 = -0.5*sqrt(F11*F22) = -3.0039e-6 < 0`, and exact quadratic proportional safety factor `FOS = 1.9208` ($f_{\mathrm{TW}}(\mathrm{FOS}\cdot\boldsymbol{\sigma}) = 1.0$). Updated Roache GCI to compute observed convergence order $p_{\mathrm{obs}} = 2.22$ (`GCI12 = 0.3595%`).
+- **Residual Cleanup & CI:** Fixed `run_verification_suite.py` docstring (`skin depth 0.15 m`), `src/__init__.py` (`Version 30.0 / Hypersonic`), `data/mass_allocation_ledger.csv` subsystem 4 label (`Inductive AC MHD` -> `DC Conductive MHD`), removed hardcoded eigenvalues from `fsi_acoustic_solver.py` and unmodeled aerothermal/Lyapunov constants from `data/transmedium_verification_metrics.json`, added `tests/test_remediation.py` to GitHub Actions CI, and refreshed `data/manifest.json` (37/37 tracked files SHA-256 verified).
+
+---
+
 ## Peer-Reviewed Benchmark Dataset - 2026-12-24
 
 - Added `data/peer_benchmarks.json`: published reference values with citations and DOIs/URLs, including Standard Seawater (SP = 35) conductivity from the PSS-78 relations (4.29 S/m at 15 C, 4.79 S/m at 20 C, 5.31 S/m at 25 C), Yamato-1 MHD thruster and sea-trial data (NASA NTRS 19960000249; Motora et al. 1991), the Sutton-Graves Earth stagnation-heating constant (1.7415e-4 SI, output in W/m^2), NASA SiC/SiC in-plane tensile strengths, and World-Wide Failure Exercise carbon/epoxy lamina strengths.

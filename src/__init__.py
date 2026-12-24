@@ -1,4 +1,6 @@
 """
-Transmedium Hypersonic Seawater MHD Vehicle Solvers Package
-Version: 30.0
+Marine Seawater DC MHD Propulsion Bounding & Composite Structural Audit Package
+Version: 4.0.0
 """
+
+__version__ = "4.0.0"
