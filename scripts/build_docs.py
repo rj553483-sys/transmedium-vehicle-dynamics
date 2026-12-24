@@ -170,8 +170,8 @@ def build_main_manuscript():
 </div>
 <h1 class="paper-title">Marine Seawater DC MHD Propulsion Bounding and Composite Structural Audit of a {v['gross_spec']:,.0f} kg Vehicle: PSS-78 Conductivity, 1D Faraday Channel Model Benchmarked to Yamato-1, Compressible Abyssal Hydrostatics, and WWFE AS4/3501-6 Tsai–Wu Failure</h1>
 <div class="author-block">
-  <strong>Jacob James Rasmussen</strong><sup>1,*</sup><br/>
-  <sup>1</sup>STEM Division, Chippewa Valley Technical College (CVTC), Eau Claire, WI, USA &nbsp;|&nbsp; ORCID: 0009-0009-7084-6523
+  <strong>Jacob J. Rasmussen</strong><sup>1,*</sup><br/>
+  <sup>1</sup>Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA &nbsp;|&nbsp; ORCID: 0009-0009-7084-6523
 </div>
 
 <div class="abstract-box">
@@ -264,7 +264,7 @@ def build_supplementary():
 <span class="meta-short">Mass Ledger &amp; Automated Verification Suite</span>
 <div class="journal-bar"><span>Transmedium Vehicle Dynamics — Supplementary Information</span><span>December 24, 2026</span></div>
 <h1 class="paper-title">Supplementary Information: {v['gross_spec']:,.0f} kg Mass Ledger &amp; Complete Verification Suite</h1>
-<div class="author-block"><strong>Jacob James Rasmussen</strong> (ORCID: 0009-0009-7084-6523)</div>
+<div class="author-block"><strong>Jacob J. Rasmussen</strong> &mdash; Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA (ORCID: 0009-0009-7084-6523)</div>
 <h2>S1. {len(v['ledger'])}-Subsystem Mass Allocation Ledger</h2>
 <table>
   <thead><tr><th>ID</th><th>Subsystem Component</th><th>Mass (kg)</th><th>Share (%)</th></tr></thead>
@@ -322,8 +322,8 @@ def build_cover_letter():
 <span class="meta-id">Cover Letter — Transmedium Vehicle Dynamics v{ver}</span>
 <span class="meta-short">Cover Letter</span>
 <div class="letter-head">
-  <strong style="font-size:12pt;color:#0B1F3A;">Jacob James Rasmussen</strong><br/>
-  STEM Division, Chippewa Valley Technical College (CVTC) | ORCID: 0009-0009-7084-6523<br/>
+  <strong style="font-size:12pt;color:#0B1F3A;">Jacob J. Rasmussen</strong><br/>
+  Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA | ORCID: 0009-0009-7084-6523<br/>
   Date: December 24, 2026
 </div>
 <p><strong>To the Editor-in-Chief,</strong></p>

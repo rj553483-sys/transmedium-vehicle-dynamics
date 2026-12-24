@@ -8,7 +8,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610722.svg)](https://doi.org/10.5281/zenodo.25610722)
 
 > **Scope:** *Marine Seawater DC MHD Propulsion Bounding, AC Inductive Null-Result, Abyssal Hydrostatics, and Composite Structural Audit (20,000 kg Class)*  
-> **Author:** Jacob James Rasmussen (CVTC STEM Division; ORCID: `0009-0009-7084-6523`)
+> **Author:** Jacob J. Rasmussen — Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA; ORCID: [`0009-0009-7084-6523`](https://orcid.org/0009-0009-7084-6523)  
+> **Archive:** Zenodo version DOI [10.5281/zenodo.25610722](https://doi.org/10.5281/zenodo.25610722) (v4.0.0); Zenodo concept DOI [10.5281/zenodo.23839163](https://doi.org/10.5281/zenodo.23839163) (all versions)  
+> **Release date:** December 24, 2026
 
 ---
 
@@ -17,6 +19,8 @@
 > **Tier 3 — First-Principles 0D/1D Bounding & Null-Result Engineering Audit.** This repository evaluates exact Maxwell seawater electromagnetic diffusion, a 1D Faraday DC conductive seawater MHD channel propulsion model benchmarked against **Yamato-1** (NASA NTRS 19960000249) and **Doss & Geyer (1993)**, compressible abyssal hydrostatics at 4,000 m, and peer-reviewed **WWFE AS4/3501-6** Tsai–Wu composite failure (**Soden, Hinton & Kaddour 1998**). It does **not** implement 3D CFD/MHD, air–sea transition, supercavitation, slam-load, or aerothermal solvers. Legacy "transmedium" and "hypersonic" labels are retained only in the repository name for archival continuity. Data provenance: [`data/manifest.json`](data/manifest.json).
 
 > **Licensing:** Source code (Python, scripts, tests) and configuration files are released under the MIT License ([`LICENSE`](LICENSE)). Manuscript prose, documentation text, and figures are © 2026 Jacob James Rasmussen, all rights reserved.
+
+> **Supersession Notice:** Release v4.0.0 (December 24, 2026) supersedes the earlier positive-design drafts in this repository's history, including the v3.0.0 *AST Submission Package* (October 31, 2026; README title *"Full-Volume Magnetohydrodynamic Trans-Medium Propulsion Dynamics"*) and earlier drafts formatted for Acta Astronautica. Those drafts are retained only in git history for provenance; the current release is scoped strictly as a 20,000 kg marine seawater DC MHD bounding and null-result audit.
 
 ---
 
@@ -67,6 +71,6 @@ $$f_{\mathrm{TW}} = F_1\sigma_1 + F_2\sigma_2 + F_{11}\sigma_1^2 + F_{22}\sigma_
 ```bash
 pip install -r requirements.txt
 python run_verification_suite.py      # Runs 13/13 canonical + 6/6 peer-benchmark checks
-python -m pytest -v                   # Runs unit & physical-invariant test suite
+python -m pytest -v                   # Runs unit & physical-invariant test suite (6/6 passing)
 python scripts/validate_manifest.py   # Validates data/manifest.json SHA-256 checksums
 ```

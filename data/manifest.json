@@ -111,8 +111,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "12cb2088f419d197976bd2bcf92db88fcf1b9022e33c56946b84e5e0adf39633",
-      "bytes": 7471,
+      "sha256": "2004fc83ed71fa580e8df72fb956c8899de039141dd29d5d8c6f8a7f1b7ec07a",
+      "bytes": 8365,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository README."
@@ -199,8 +199,8 @@
     },
     {
       "path": "scripts/build_docs.py",
-      "sha256": "b44de3e8664ec8dafcc25f3f571c6825215db5fb8efacf6b5d1481237df1bbe1",
-      "bytes": 29791,
+      "sha256": "e233313d6275ac207199fc424e9c23ac0c3d89920060d3b8cc2c28d2dce0d822",
+      "bytes": 29942,
       "dataset_version": "v4.0.0",
       "data_tier": "code",
       "description": "PDF deliverable builder: computes every reported value at build time from the live v4.0.0 solver APIs and embeds the regenerated v4.0.0 figures."
@@ -327,8 +327,8 @@
     },
     {
       "path": "docs/Main_Manuscript.pdf",
-      "sha256": "fd180e654162365096355c22e8e24064254a8140a9c759822ecec1b76168da9d",
-      "bytes": 151681,
+      "sha256": "0d6301bd5d1f306b34a4ddcf9495d834317db165abb6afb3eec830b4fa5f78cd",
+      "bytes": 151692,
       "dataset_version": "1.0.0",
       "data_tier": "documentation",
       "description": "Compiled main manuscript PDF with 4 embedded vector figures"
