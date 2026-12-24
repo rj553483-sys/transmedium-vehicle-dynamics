@@ -8,7 +8,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610722.svg)](https://doi.org/10.5281/zenodo.25610722)
 
 > **Scope:** *Marine Seawater DC MHD Propulsion Bounding, AC Inductive Null-Result, Abyssal Hydrostatics, and Composite Structural Audit (20,000 kg Class)*  
-> **Author:** Jacob J. Rasmussen — Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA; ORCID: [`0009-0009-7084-6523`](https://orcid.org/0009-0009-7084-6523)  
+> **Author:** Jacob J. Rasmussen — Independent Researcher, Wisconsin, USA; ORCID: [`0009-0009-7084-6523`](https://orcid.org/0009-0009-7084-6523)  
 > **Archive:** Zenodo version DOI [10.5281/zenodo.25610722](https://doi.org/10.5281/zenodo.25610722) (v4.0.0); Zenodo concept DOI [10.5281/zenodo.23839163](https://doi.org/10.5281/zenodo.23839163) (all versions)  
 > **Release date:** December 24, 2026
 

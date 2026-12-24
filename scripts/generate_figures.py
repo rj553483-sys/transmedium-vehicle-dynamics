@@ -397,7 +397,8 @@ def make_figure4():
     ax2.set_xlabel("Computed Value / Limit or Reference (%)")
     ax2.set_title(f"(b) v{PACKAGE_VERSION} Verification Margins (Solver-Computed)")
     ax2.set_xlim(0, 125)
-    ax2.legend(loc="lower right", fontsize=7.4)
+    # Place the legend below the axes so it never overlaps the bottom bar or its value label.
+    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.20), ncol=1, fontsize=7.4, frameon=False)
 
     fig.suptitle(f"Figure 4: Vehicle Mass Closure & v{PACKAGE_VERSION} Canonical Verification Margins",
                  fontsize=12, fontweight="bold", y=1.02)

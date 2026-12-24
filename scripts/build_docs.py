@@ -171,12 +171,12 @@ def build_main_manuscript():
 <h1 class="paper-title">Marine Seawater DC MHD Propulsion Bounding and Composite Structural Audit of a {v['gross_spec']:,.0f} kg Vehicle: PSS-78 Conductivity, 1D Faraday Channel Model Benchmarked to Yamato-1, Compressible Abyssal Hydrostatics, and WWFE AS4/3501-6 Tsai–Wu Failure</h1>
 <div class="author-block">
   <strong>Jacob J. Rasmussen</strong><sup>1,*</sup><br/>
-  <sup>1</sup>Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA &nbsp;|&nbsp; ORCID: 0009-0009-7084-6523
+  <sup>1</sup>Independent Researcher, Wisconsin, USA &nbsp;|&nbsp; ORCID: 0009-0009-7084-6523
 </div>
 
 <div class="abstract-box">
   <h2>Abstract</h2>
-  <p>This repository is a Tier 3, first-principles 0D/1D bounding and null-result engineering audit of a {v['gross_spec']:,.0f} kg marine vehicle concept. Using the PSS-78 Standard Seawater conductivity at 20 °C and <em>S</em><sub>P</sub> = 35 (&sigma; = {v['sigma']:.4f} S/m; Lewis, 1980; Pawlowicz, 2008), the exact Maxwell skin depth at 25.0 kHz is &delta; = {v['delta25']:.4f} m, and the magnetic Reynolds number is <em>R</em><sub>m</sub> = &mu;<sub>0</sub>&sigma;<em>vL</em> = {_sci(v['rm'])} &ll; 1 (<em>v</em> = 10 m/s, <em>L</em> = 2.0 m), confirming that AC inductive seawater MHD is non-viable (Doss &amp; Geyer, 1993). Propulsion is evaluated with a 1D Faraday DC conductive seawater MHD channel model: the Yamato-1 benchmark ({yc['B_Tesla']:.0f} T, {yc['current_A']:,.0f} A, {yc['n_thrusters']} thrusters) gives {y['lorentz_thrust_per_thruster_N']:,.0f} N per thruster ({y['total_lorentz_thrust_kN']:.2f} kN total Lorentz thrust) at an ideal electromagnetic efficiency of {100 * y['ideal_em_efficiency']:.2f}%, and the 20-ton {rc['B_Tesla']:.0f} T REBCO concept gives {r['total_lorentz_thrust_kN']:.2f} kN Lorentz and {r['total_net_thrust_kN']:.2f} kN net thrust for {r['total_electrical_power_MW']:.3f} MW electrical input ({100 * r['ideal_em_efficiency']:.2f}% ideal EM efficiency). Compressible seawater hydrostatics give {v['p_comp']:.4f} MPa at 4,000 m ({v['p_incomp']:.4f} MPa incompressible). For WWFE AS4/3501-6 carbon/epoxy (Soden, Hinton &amp; Kaddour, 1998) with <em>F</em><sub>12</sub> = {_sci(c['F12'])} MPa<sup>&minus;2</sup> &lt; 0, the Quadrant III state (&minus;158.5, &minus;110.0, 0.0) MPa has Tsai–Wu index <em>f</em><sub>TW</sub> = {v['f_tw']:.4f} and exact quadratic safety factor FOS = {v['fos']:.4f}; the Roache GCI<sub>12</sub> is {v['gci']:.4f}% (<em>p</em><sub>obs</sub> = {v['p_obs']:.2f}).</p>
+  <p>This repository is a Tier 3, first-principles 0D/1D bounding and null-result engineering audit of a {v['gross_spec']:,.0f} kg marine vehicle concept. Using the PSS-78 Standard Seawater conductivity at 20 °C and <em>S</em><sub>P</sub> = 35 (&sigma; = {v['sigma']:.4f} S/m; Lewis, 1980; Pawlowicz, 2008), the exact Maxwell skin depth at 25.0 kHz is &delta; = {v['delta25']:.4f} m, and the magnetic Reynolds number is <em>R</em><sub>m</sub> = &mu;<sub>0</sub>&sigma;<em>vL</em> = {_sci(v['rm'])} &ll; 1 (<em>v</em> = 10 m/s, <em>L</em> = 2.0 m), confirming that AC inductive seawater MHD is non-viable (Doss &amp; Geyer, 1993). Propulsion is evaluated with a 1D Faraday DC conductive seawater MHD channel model: the Yamato-1 benchmark ({yc['B_Tesla']:.0f} T, {yc['current_A']:,.0f} A, {yc['n_thrusters']} thrusters) gives {y['lorentz_thrust_per_thruster_N']:,.0f} N per thruster ({y['total_lorentz_thrust_kN']:.2f} kN total Lorentz thrust) at an ideal electromagnetic efficiency of {100 * y['ideal_em_efficiency']:.2f}%, and the 20-ton {rc['B_Tesla']:.0f} T REBCO concept gives {r['total_lorentz_thrust_kN']:.2f} kN Lorentz and {r['total_net_thrust_kN']:.2f} kN net thrust for {r['total_electrical_power_MW']:.3f} MW electrical input ({100 * r['ideal_em_efficiency']:.2f}% ideal EM efficiency). Compressible seawater hydrostatics give {v['p_comp']:.4f} MPa at 4,000 m ({v['p_incomp']:.4f} MPa incompressible). For WWFE AS4/3501-6 carbon/epoxy (Soden, Hinton &amp; Kaddour, 1998) with <em>F</em><sub>12</sub> = {_sci(c['F12'])} MPa<sup>&minus;2</sup> &lt; 0, the Quadrant III state (&minus;158.5, &minus;110.0, 0.0) MPa has Tsai–Wu index <em>f</em><sub>TW</sub> = {v['f_tw']:.4f} and exact quadratic safety factor FOS = {v['fos']:.4f}. The Roache GCI<sub>12</sub> is {v['gci']:.4f}% (<em>p</em><sub>obs</sub> = {v['p_obs']:.2f}).</p>
   <div class="keywords"><strong>Keywords:</strong> Seawater DC MHD; Yamato-1; Magnetic Reynolds number; Exact Maxwell skin depth; Abyssal hydrostatics; Tsai–Wu failure criterion; AS4/3501-6.</div>
 </div>
 
@@ -264,7 +264,7 @@ def build_supplementary():
 <span class="meta-short">Mass Ledger &amp; Automated Verification Suite</span>
 <div class="journal-bar"><span>Transmedium Vehicle Dynamics — Supplementary Information</span><span>December 24, 2026</span></div>
 <h1 class="paper-title">Supplementary Information: {v['gross_spec']:,.0f} kg Mass Ledger &amp; Complete Verification Suite</h1>
-<div class="author-block"><strong>Jacob J. Rasmussen</strong> &mdash; Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA (ORCID: 0009-0009-7084-6523)</div>
+<div class="author-block"><strong>Jacob J. Rasmussen</strong> &mdash; Independent Researcher, Wisconsin, USA (ORCID: 0009-0009-7084-6523)</div>
 <h2>S1. {len(v['ledger'])}-Subsystem Mass Allocation Ledger</h2>
 <table>
   <thead><tr><th>ID</th><th>Subsystem Component</th><th>Mass (kg)</th><th>Share (%)</th></tr></thead>
@@ -323,7 +323,7 @@ def build_cover_letter():
 <span class="meta-short">Cover Letter</span>
 <div class="letter-head">
   <strong style="font-size:12pt;color:#0B1F3A;">Jacob J. Rasmussen</strong><br/>
-  Independent Researcher, CVTC STEM Division (Chippewa Valley Technical College), Wisconsin, USA | ORCID: 0009-0009-7084-6523<br/>
+  Independent Researcher, Wisconsin, USA | ORCID: 0009-0009-7084-6523<br/>
   Date: December 24, 2026
 </div>
 <p><strong>To the Editor-in-Chief,</strong></p>
