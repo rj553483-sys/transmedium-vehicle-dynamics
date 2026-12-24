@@ -5,7 +5,7 @@
 ![Mass Closure](https://img.shields.io/badge/mass%20closure-100.00%25%20(20%2C000%20kg)-0072B2)
 ![License](https://img.shields.io/badge/license-MIT-4B5563)
 [![CI](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml/badge.svg)](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23839164.svg)](https://doi.org/10.5281/zenodo.23839164)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610722.svg)](https://doi.org/10.5281/zenodo.25610722)
 
 > **Scope:** *Marine Seawater DC MHD Propulsion Bounding, AC Inductive Null-Result, Abyssal Hydrostatics, and Composite Structural Audit (20,000 kg Class)*  
 > **Author:** Jacob James Rasmussen (CVTC STEM Division; ORCID: `0009-0009-7084-6523`)

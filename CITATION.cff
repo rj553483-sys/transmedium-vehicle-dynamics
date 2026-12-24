@@ -9,10 +9,11 @@ version: "4.0.0"
 date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/rj553483-sys/transmedium-vehicle-dynamics"
+doi: "10.5281/zenodo.25610722"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.23839164"
-    description: "Zenodo archive of release v3.0.0"
+    value: "10.5281/zenodo.25610722"
+    description: "Zenodo archive of version 4.0.0 (this version)"
   - type: doi
     value: "10.5281/zenodo.23839163"
     description: "Zenodo concept DOI (all versions)"

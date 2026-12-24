@@ -79,8 +79,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "a5f416f4de3585139b36471fd04509ef4acb117c472a8d7ed914d9a0e142ba15",
-      "bytes": 610,
+      "sha256": "fbead465b1e1127b69b62b3184657413d33c010346cd8fb50262b8e213347f13",
+      "bytes": 655,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Citation metadata."
@@ -111,7 +111,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "354c7121063c8f412b32cf896749f9e697e369316c325e765ac75a5fcd4f19c2",
+      "sha256": "544bad0bd1cb32e4b4fb375d081c9d3c033e24fa13ac1921c85503202eaed009",
       "bytes": 7444,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
