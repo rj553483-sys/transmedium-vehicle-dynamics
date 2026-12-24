@@ -1,0 +1,21 @@
+{
+  "title": "transmedium-vehicle-dynamics: Multi-Physics Bounding Analysis of a 20,000 kg Transmedium Vehicle",
+  "description": "<p>Bounding / null-result audit of a 20,000 kg transmedium vehicle concept: exact Maxwell seawater skin depth, DC conductive MHD bounds, and abyssal SiC/SiC structural closure. Values are algebraic 0D/1D bounds, not 3D CFD/MHD or experimental measurements.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Rasmussen, Jacob James",
+      "affiliation": "Chippewa Valley Technical College (STEM Division)",
+      "orcid": "0009-0009-7084-6523"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "magnetohydrodynamics",
+    "seawater",
+    "bounding analysis",
+    "structural mechanics",
+    "SiC"
+  ],
+  "access_right": "open"
+}

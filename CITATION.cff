@@ -6,6 +6,13 @@ authors:
     orcid: "https://orcid.org/0009-0009-7084-6523"
 title: "transmedium-vehicle-dynamics"
 version: "3.1.0"
-date-released: 2026-12-24
+date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/rj553483-sys/transmedium-vehicle-dynamics"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23839164"
+    description: "Zenodo archive of release v3.0.0"
+  - type: doi
+    value: "10.5281/zenodo.23839163"
+    description: "Zenodo concept DOI (all versions)"

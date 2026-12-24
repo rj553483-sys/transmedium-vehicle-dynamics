@@ -71,16 +71,16 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "3083275be0a0fe415d799e7716eae0c246645e531b223f216ea260c7f368ebb9",
-      "bytes": 2467,
+      "sha256": "868ed6e2bf45c97b8a0c9c529a34c310b09e20bc4c78330f73420501b5904e50",
+      "bytes": 2948,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository changelog."
     },
     {
       "path": "CITATION.cff",
-      "sha256": "40ecd82ca227fa961776565a7349b673c34c8e567c6a63f76a55f236bad1cbe4",
-      "bytes": 388,
+      "sha256": "5d0ebf5f69b47da9bae179b9849b8c4b5a13e5bc98d6f87c2f84f2d57a345fc7",
+      "bytes": 610,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Citation metadata."
@@ -95,8 +95,8 @@
     },
     {
       "path": "LICENSE",
-      "sha256": "68a3b83c07a0f143460e20c6f949c9e2c31f3b650197ad6c6fc5595dbd99809f",
-      "bytes": 54,
+      "sha256": "eee83a76f64655db6707bcb05081ca01b654d25c67794f4791469bb7d30f1611",
+      "bytes": 1078,
       "dataset_version": "MIT",
       "data_tier": "documentation",
       "description": "MIT License."
@@ -111,8 +111,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "27d035ddd61e60099d84c873925a60ef309a891ad1130de78b6568c85119d149",
-      "bytes": 7365,
+      "sha256": "ca512b652ff383c7ab9fdb705886fe8812da1375e0a175802558af6edfe4e5f8",
+      "bytes": 7683,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository README."
@@ -284,6 +284,14 @@
       "dataset_version": "root-level compatibility wrapper",
       "data_tier": "code",
       "description": "Root-level structural verification compatibility wrapper."
+    },
+    {
+      "path": ".zenodo.json",
+      "sha256": "6e11d2fee07e1fdf8e16dfe42aa1397b2b452be545b5695b94796c78da15004f",
+      "bytes": 782,
+      "dataset_version": "repository metadata",
+      "data_tier": "documentation",
+      "description": "Zenodo deposition metadata (.zenodo.json)."
     }
   ]
 }

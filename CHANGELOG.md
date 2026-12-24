@@ -1,5 +1,12 @@
 # Changelog
 
+## Repository Metadata Polish - 2026-12-24
+
+- Added live GitHub Actions CI badge to `README.md` and a Zenodo DOI badge.
+- Restored the full standard MIT License text in `LICENSE` (previously truncated), so GitHub detects the license as MIT. The prose/figures licensing note remains in `README.md`.
+- Synchronized `CITATION.cff` (author Jacob James Rasmussen, ORCID 0009-0009-7084-6523).
+- Added `.zenodo.json` deposition metadata (used by Zenodo for any future archived release).
+
 ## Complete Manifest Cataloging — 2026-12-24 (Final Compliance Cleanup)
 
 - `data/manifest.json` now lists **every tracked file** in the repository (33 entries; `data/manifest.json` itself excluded) with SHA-256 and byte size. No file was deleted.

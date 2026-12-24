@@ -4,6 +4,8 @@
 ![Verification](https://img.shields.io/badge/canonical%20suite-8%2F8%20passing-16A34A)
 ![Mass Closure](https://img.shields.io/badge/mass%20closure-100.00%25%20(20%2C000%20kg)-0072B2)
 ![License](https://img.shields.io/badge/license-MIT-4B5563)
+[![CI](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml/badge.svg)](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23839164.svg)](https://doi.org/10.5281/zenodo.23839164)
 
 > **Manuscript:** *"Multi-Physics Systems Architecture of a 20,000 kg Transmedium Vehicle: Exact Maxwell Seawater Skin Depth, DC Conductive MHD Bounding, and Abyssal SiC/SiC Structural Closure"*  
 > **Author:** Jacob James Rasmussen (CVTC STEM Division; ORCID: `0009-0009-7084-6523`)
