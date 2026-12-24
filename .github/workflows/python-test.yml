@@ -24,3 +24,5 @@ jobs:
           python -m src.mhd_solver
           python -m src.structural_solver
           python run_verification_suite.py
+      - name: Validate data/manifest.json (schema + SHA-256)
+        run: python scripts/validate_manifest.py

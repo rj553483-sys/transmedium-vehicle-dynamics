@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transmedium-vehicle-dynamics"
+version = "3.1.0"
+description = "20,000 kg marine / seawater DC MHD bounding and null-result audit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jacob James Rasmussen" }]
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+    "reportlab>=4.0.0",
+    "python-docx>=0.8.11",
+    "pytest>=7.0.0"
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+# "python -m pytest" puts the repository root on sys.path, so "src" imports resolve
+# without PYTHONPATH. CI baseline: Python 3.12.
+testpaths = ["tests"]

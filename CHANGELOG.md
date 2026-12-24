@@ -1,5 +1,11 @@
 # Changelog
 
+## Compliance Pass — 2026-12-24 (GitHub Repository Compliance Checklist)
+
+- Added Tier 3 Bounding / Null-Result Audit Scope & Status banner and code vs. prose/figures licensing note.
+- Added `.gitignore`, `pyproject.toml`, `data/manifest.json` (SHA-256 of data files and root CSV inputs) and `scripts/validate_manifest.py`; CI now validates the manifest.
+
+
 ## Pass 4 — 2026-12-24 (Scope Reconciliation)
 
 - Added a Scope Statement to `README.md` and `scripts/build_docs.py` separating the 20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit from legacy transmedium (air–sea transition) claims.

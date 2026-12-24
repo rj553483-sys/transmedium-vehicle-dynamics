@@ -10,6 +10,12 @@
 
 ---
 
+## Scope & Status (Compliance Pass, 2026-12-24)
+
+> **Tier 3 — Bounding / Null-Result Audit.** This repository is a 0D/1D algebraic bounding and null-result audit of a 20,000 kg marine / seawater DC MHD concept (see the Scope Statement below). It does **not** implement 3D CFD/MHD, air–sea transition, slam-load, or electrolysis models, and none of its results should be read as demonstrated propulsion or full coupled-system claims. Data provenance: [`data/manifest.json`](data/manifest.json).
+
+> **Licensing:** Source code (Python, scripts) and configuration files are released under the MIT License ([`LICENSE`](LICENSE)). Manuscript prose, documentation text, and figures are © 2026 Jacob James Rasmussen, all rights reserved; they may be quoted with attribution but are not relicensed under MIT.
+
 ## Scope Statement (Pass 4, 2026-12-24)
 
 This repository is a **20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit**. Its verified content is:
@@ -86,3 +92,9 @@ python scripts/build_docs.py          # Rebuild journal-grade PDF deliverables
 
 > **Binary artifacts:** The repository tracks the vector SVG figures. The 300-DPI PNG figures and the `docs/*.pdf` manuscript deliverables are generated locally with the commands above (`scripts/build_docs.py` embeds the committed SVG figures) and are included in the accompanying release archive.
 - **References (DOIs):** Doss & Geyer (1993) `10.5957/jsr.1993.37.1.49`; Millero & Poisson (1981) `10.1016/0198-0149(81)90122-9`; Tsai & Wu (1971) `10.1177/002199837100500106`; Roache (1994) `10.1115/1.2910291`.
+
+Compliance checks:
+
+```bash
+python scripts/validate_manifest.py     # validate data/manifest.json schema, data_tier labels and SHA-256 checksums
+```

@@ -1,0 +1,53 @@
+{
+  "manifest_schema_version": "1.0.0",
+  "repository": "transmedium-vehicle-dynamics",
+  "generated": "2026-12-24",
+  "hash_algorithm": "sha256",
+  "validation": "python scripts/validate_manifest.py (also run in GitHub Actions CI)",
+  "data_tier_definitions": {
+    "raw": "Primary observational / experimental records as distributed by the source archive.",
+    "summary": "Derived, aggregated, or solver-generated values (not primary records).",
+    "config": "Reproduction / configuration inputs.",
+    "metadata": "Descriptive documentation about data access.",
+    "code": "Solver or verification source whose embedded constants are provenance inputs.",
+    "figure": "Committed vector figure generated from the solvers."
+  },
+  "notes": [
+    "Bounding / null-result audit: values are algebraic 0D/1D bounds, not 3D CFD/MHD or experimental measurements.",
+    "data_tier: no entry is raw experimental data."
+  ],
+  "files": [
+    {
+      "path": "data/transmedium_verification_metrics.json",
+      "sha256": "030e715d19279e45cba563986b2ae8254fbc5277c3012cf713642aa1962ae796",
+      "bytes": 1951,
+      "dataset_version": "v3.1.0",
+      "data_tier": "summary",
+      "description": "Canonical verification metrics checked by run_verification_suite.py (8 checks)."
+    },
+    {
+      "path": "data/mass_allocation_ledger.csv",
+      "sha256": "78e489d8a5f982beab2de6e047e3c0b659fba26939f462bd0ed31f19e6324752",
+      "bytes": 359,
+      "dataset_version": "v3.1.0",
+      "data_tier": "summary",
+      "description": "Subsystem mass allocation ledger (20,000 kg closure)."
+    },
+    {
+      "path": "mhd_thrust_data.csv",
+      "sha256": "4c00e369ae9be86bc0a8b43f1ff01c86326497c58d74df05562ff42246d75153",
+      "bytes": 3425,
+      "dataset_version": "v3.1.0",
+      "data_tier": "summary",
+      "description": "Solver-generated DC MHD thrust vs slip curve (root-level legacy path)."
+    },
+    {
+      "path": "aerothermal_envelope_data.csv",
+      "sha256": "39926e9d81e1c36e25477b0123923ae8d2155fc2d4518cc37347e02ed62cfd6f",
+      "bytes": 2717,
+      "dataset_version": "legacy",
+      "data_tier": "summary",
+      "description": "Legacy aerothermal envelope table; not referenced by the canonical verification suite."
+    }
+  ]
+}
