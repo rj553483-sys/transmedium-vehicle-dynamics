@@ -1,5 +1,12 @@
 # Changelog
 
+## Peer-Reviewed Benchmark Dataset - 2026-12-24
+
+- Added `data/peer_benchmarks.json`: published reference values with citations and DOIs/URLs, including Standard Seawater (SP = 35) conductivity from the PSS-78 relations (4.29 S/m at 15 C, 4.79 S/m at 20 C, 5.31 S/m at 25 C), Yamato-1 MHD thruster and sea-trial data (NASA NTRS 19960000249; Motora et al. 1991), the Sutton-Graves Earth stagnation-heating constant (1.7415e-4 SI, output in W/m^2), NASA SiC/SiC in-plane tensile strengths, and World-Wide Failure Exercise carbon/epoxy lamina strengths.
+- Added `scripts/check_peer_benchmarks.py`: called by `run_verification_suite.py` after the 8 canonical specification checks. The 8 canonical checks and their results are unchanged.
+- Findings recorded by the check (informational, not failures): the repository conductivity 4.5 S/m matches SP = 35 seawater near 17.1 C rather than 20 C; the repository 110.0 kN DC MHD bounding thrust is an algebraic envelope, compared for context with the Yamato-1 design thrust of 8.0 kN total; the Tsai-Wu coefficients imply uniaxial strengths Xt = 418, Xc = 478, Yt = 312, Yc = 356 MPa, and F12 has the opposite sign to the common -0.5*sqrt(F11*F22) choice. No source for the Tsai-Wu coefficients is cited in the repository.
+- `data/manifest.json` updated: 36 tracked files listed (`data/manifest.json` itself excluded).
+
 ## Repository Metadata Polish - 2026-12-24
 
 - Added live GitHub Actions CI badge to `README.md` and a Zenodo DOI badge.

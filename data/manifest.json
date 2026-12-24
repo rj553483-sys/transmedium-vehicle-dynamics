@@ -71,8 +71,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "868ed6e2bf45c97b8a0c9c529a34c310b09e20bc4c78330f73420501b5904e50",
-      "bytes": 2948,
+      "sha256": "ae8057956b2a3b70a36fcb576abf0964eec3eac88f83f3d41211e9b77b26cf89",
+      "bytes": 4308,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository changelog."
@@ -191,8 +191,8 @@
     },
     {
       "path": "run_verification_suite.py",
-      "sha256": "81a31f0f8c58818e39c6e7689f88511b4eead20bdc5f1a44f588b9f5142eb0f9",
-      "bytes": 4115,
+      "sha256": "015ce68f33eb81f9780cb4ceb8652f0f742299c786978049763413b8f1dc03a4",
+      "bytes": 4428,
       "dataset_version": "v3.1.0 canonical",
       "data_tier": "code",
       "description": "Canonical verification suite (8 checks), run by CI."
@@ -292,6 +292,22 @@
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Zenodo deposition metadata (.zenodo.json)."
+    },
+    {
+      "path": "data/peer_benchmarks.json",
+      "sha256": "a5d34b7e8d48d5ac800e06b0ac4174f0b70a834cdf407d5084457218c6b3d0ea",
+      "bytes": 9996,
+      "dataset_version": "peer benchmarks 2026-12-24",
+      "data_tier": "summary",
+      "description": "Published reference values (seawater conductivity from PSS-78, Yamato-1 MHD thruster/sea-trial data, Sutton-Graves Earth constant, SiC/SiC and carbon/epoxy strengths) with citations and DOIs/URLs; checked by scripts/check_peer_benchmarks.py."
+    },
+    {
+      "path": "scripts/check_peer_benchmarks.py",
+      "sha256": "c957ec4889ab2c6c4accd6758b621f7a83b490c161213980179a88e1e0171506",
+      "bytes": 8106,
+      "dataset_version": "peer benchmarks 2026-12-24",
+      "data_tier": "code",
+      "description": "Supplementary peer-benchmark consistency check, run by run_verification_suite.py after the 8 canonical checks."
     }
   ]
 }

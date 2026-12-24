@@ -88,6 +88,11 @@ def run_all():
         print(f"--- {label}: {' '.join(os.path.basename(c) for c in cmd)} ---")
         subprocess.run(cmd, check=True, cwd=REPO_ROOT)
     check_against_spec()
+    # Supplementary peer-benchmark check (data/peer_benchmarks.json). This is separate from,
+    # and does not change, the 8 canonical specification checks above.
+    from scripts import check_peer_benchmarks
+    if check_peer_benchmarks.main() != 0:
+        raise AssertionError("Peer-benchmark check FAILED.")
     print("ALL VERIFICATION SUITES COMPLETED SUCCESSFULLY.\n")
 
 

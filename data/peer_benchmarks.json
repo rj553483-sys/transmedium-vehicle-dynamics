@@ -1,0 +1,219 @@
+{
+  "dataset": "peer_benchmarks",
+  "repository": "transmedium-vehicle-dynamics",
+  "compiled": "2026-12-24",
+  "scope_note": "Published reference values used to benchmark the 20,000 kg (20-ton) marine / seawater DC MHD bounding and null-result audit. These are literature values transcribed from the cited sources (data_tier summary), not measurements produced by this repository. Each entry records what was verified and where.",
+  "sources": {
+    "pss78": {
+      "citation": "Lewis, E. L. (1980). The practical salinity scale 1978 and its antecedents. IEEE Journal of Oceanic Engineering, 5(1), 3-8. Practical Salinity Scale 1978 defining equations; evaluated here with the TEOS-10 GSW implementation (gsw.SP_from_C).",
+      "note": "Absolute conductivity of Standard Seawater (SP = 35) at t68 = 15 C, p = 0 is 42.914 mS/cm = 4.2914 S/m by the PSS-78 definition.",
+      "url": "https://www.teos-10.org/pubs/gsw/html/gsw_contents.html",
+      "doi": "10.1109/JOE.1980.1145448"
+    },
+    "pawlowicz2008": {
+      "citation": "Pawlowicz, R. (2008). Calculating the conductivity of natural waters. Limnology and Oceanography: Methods, 6(9), 489-501.",
+      "doi": "10.4319/lom.2008.6.489"
+    },
+    "yamato_sasakawa1996": {
+      "citation": "Sasakawa, Y., Takezawa, S., Sugawara, Y., & Kyotani, Y. The Superconducting MHD-Propelled Ship YAMATO-I. Ship & Ocean Foundation. NASA NTRS 19960000249.",
+      "url": "https://ntrs.nasa.gov/citations/19960000249",
+      "note": "Project report (not a journal article). Tables 1, 3, 4 and sea-trial text read directly from the NTRS PDF."
+    },
+    "motora1991": {
+      "citation": "Motora, S., Takezawa, S., & Tamama, H. (1991). Development of the MHD ship YAMATO-1. OCEANS 91 Proceedings, 1636-1641.",
+      "doi": "10.1109/oceans.1991.606542"
+    },
+    "takezawa1994": {
+      "citation": "Takezawa, S., et al. (1994). Sea trials of superconducting electro magneto-hydrodynamic propulsion ship, 'YAMATO 1'. Conference Proc. Japan Society of Naval Architects and Ocean Engineers, 221, 77-82 (in Japanese).",
+      "url": "https://www.jstage.jst.go.jp/article/kansaiks/221/0/221_77/_article/-char/en"
+    },
+    "doss1993": {
+      "citation": "Doss, E. D., & Geyer, H. K. (1993). MHD seawater propulsion. Journal of Ship Research, 37(1), 49-57.",
+      "doi": "10.5957/jsr.1993.37.1.49"
+    },
+    "meng1991": {
+      "citation": "Meng, J. C. S., Hrubes, J. D., Hendricks, P. J., Thiviewet, D. P., & Henoch, C. W. (1991). Experimental studies of a superconducting electromagnetic thruster for seawater propulsion and future technological challenges. OCEANS 91 Proceedings, 1613-1620.",
+      "doi": "10.1109/oceans.1991.606539",
+      "note": "Only bibliographic metadata verified; full text not accessed, so no numerical values from this paper are stored."
+    },
+    "lin1991": {
+      "citation": "Lin, T. F., Gilbert, J. B., & Roy, G. D. (1991). Analyses of magnetohydrodynamic propulsion with seawater for underwater vehicles. Journal of Propulsion and Power, 7(6), 1081-1083.",
+      "doi": "10.2514/3.23433",
+      "note": "Only bibliographic metadata verified; full text not accessed, so no numerical values from this paper are stored."
+    },
+    "sutton_graves1971": {
+      "citation": "Sutton, K., & Graves, R. A., Jr. (1971). A general stagnation-point convective heating equation for arbitrary gas mixtures. NASA TR R-376.",
+      "url": "https://ntrs.nasa.gov/citations/19720003329"
+    },
+    "nasa_tfaws2012": {
+      "citation": "NASA TFAWS (2012), Aerothermodynamics Course, Lecture 1: Stagnation Point Heating. Gives Sutton-Graves q_s = k sqrt(rho/R_n) V^3 with k = 1.7415e-4 (Earth), k = 1.9027e-4 (Mars), SI units.",
+      "url": "https://tfaws.nasa.gov/TFAWS12/Proceedings/Aerothermodynamics%20Course.pdf",
+      "note": "Worked example in the same lecture: qw = 1.7415e-4*sqrt(3.1459e-4/1)*3535^3 = 13.6 W/cm^2. Direct evaluation gives 1.364e5 W/m^2 = 13.64 W/cm^2, so k = 1.7415e-4 (SI) returns W/m^2 (equivalently 1.7415e-8 returns W/cm^2)."
+    },
+    "fay_riddell1958": {
+      "citation": "Fay, J. A., & Riddell, F. R. (1958). Theory of stagnation point heat transfer in dissociated air. Journal of the Aerospace Sciences, 25(2), 73-85.",
+      "doi": "10.2514/8.7517"
+    },
+    "tsai_wu1971": {
+      "citation": "Tsai, S. W., & Wu, E. M. (1971). A general theory of strength for anisotropic materials. Journal of Composite Materials, 5(1), 58-80.",
+      "doi": "10.1177/002199837100500106"
+    },
+    "bhatt_kiser2021": {
+      "citation": "Bhatt, R. T., & Kiser, J. D. (2021). In-plane tensile properties, creep behavior and failure mechanisms of CVI and PIP SiC/SiC composites at temperatures to 1,650 C in air. NASA/TM-20210021598.",
+      "url": "https://ntrs.nasa.gov/citations/20210021598",
+      "note": "NASA technical memorandum (not peer reviewed). Table I."
+    },
+    "dicarlo2004": {
+      "citation": "DiCarlo, J. A., Yun, H. M., Morscher, G. N., & Bhatt, R. T. (2004). High-performance SiC/SiC ceramic composite systems developed for 1315 C (2400 F) engine components. In NASA Glenn Research and Technology 2003.",
+      "url": "https://ntrs.nasa.gov/citations/20050192159",
+      "note": "NASA annual report article (not peer reviewed)."
+    },
+    "soden1998": {
+      "citation": "Soden, P. D., Hinton, M. J., & Kaddour, A. S. (1998). Lamina properties, lay-up configurations and loading conditions for a range of fibre-reinforced composite laminates. Composites Science and Technology, 58(7), 1011-1022.",
+      "doi": "10.1016/S0266-3538(98)00078-5",
+      "note": "Values read from Table 1 of the book reprint in Hinton, Kaddour & Soden (eds.), Failure Criteria in Fibre-Reinforced-Polymer Composites: The World-Wide Failure Exercise, Elsevier, 2004 (chapter doi:10.1016/b978-008044475-8/50003-2)."
+    },
+    "gao2019": {
+      "citation": "Gao, X., Dong, H., Zhang, S., & Song, Y. (2019). Multi-scale modeling and experimental study of the strength of plain-woven SiC/SiC composites. Applied Composite Materials, 26(5-6), 1333-1348.",
+      "doi": "10.1007/s10443-019-09783-5",
+      "note": "Peer-reviewed SiC/SiC strength study; bibliographic metadata verified, numerical values not extracted (paywalled), so none are stored."
+    }
+  },
+  "seawater_conductivity": {
+    "definition": "Conductivity of Standard Seawater, practical salinity SP = 35, p = 0 dbar, computed from the PSS-78 defining relations (inverse of gsw.SP_from_C).",
+    "standard_seawater_15C_S_m": 4.2914,
+    "values_S_m": {
+      "15C": 4.2918,
+      "20C": 4.7918,
+      "25C": 5.3071
+    },
+    "temperature_C_at_which_SP35_conductivity_equals_4p5_S_m": 17.1,
+    "repo_value_S_m": 4.5,
+    "sources": [
+      "pss78",
+      "pawlowicz2008"
+    ]
+  },
+  "yamato_1_mhd_thruster": {
+    "design_field_at_duct_center_T": 4,
+    "bore_center_field_range_T": [
+      3.5,
+      4
+    ],
+    "max_field_on_superconductor_T": [
+      5.5,
+      5.9
+    ],
+    "design_electrode_current_A": 2000,
+    "design_thrust_per_thruster_N": 4000,
+    "thruster_weight_with_cryostat_t": [
+      18,
+      15.8
+    ],
+    "number_of_thrusters": 2,
+    "ship_displacement_t": 185,
+    "design_speed_knots_at_lorentz_force_N": {
+      "speed_knots": 8,
+      "lorentz_force_N": 16000
+    },
+    "sea_trial_speed_knots_at_2T": 5.3,
+    "extrapolated_speed_knots_at_4T": 7.5,
+    "efficiency_statement": "Conclusion of the source: superconducting MHD ship propulsion had 'just come out of laboratory, unable to vie in propulsion efficiency with ships using conventional modes of propulsion.' No numerical efficiency is stated in the NTRS paper, so none is stored.",
+    "sources": [
+      "yamato_sasakawa1996",
+      "motora1991",
+      "takezawa1994"
+    ]
+  },
+  "stagnation_heating": {
+    "sutton_graves_k_earth_SI": 0.00017415,
+    "sutton_graves_k_output_unit": "W/m^2",
+    "formula": "q_s = k * sqrt(rho_inf / R_n) * V^3, rho in kg/m^3, R_n in m, V in m/s",
+    "worked_example": {
+      "rho_kg_m3": 0.00031459,
+      "R_n_m": 1,
+      "V_m_s": 3535,
+      "q_W_cm2": 13.6
+    },
+    "applicability": "Blunt axisymmetric body in atmospheric entry; not applicable to underwater or air-sea transition heating.",
+    "sources": [
+      "sutton_graves1971",
+      "nasa_tfaws2012",
+      "fay_riddell1958"
+    ],
+    "sutton_graves_k_earth_SI_for_W_cm2": 1.7415e-08
+  },
+  "composite_strength_benchmarks": {
+    "sic_sic_2d_woven_in_plane_tension_RT": {
+      "bhatt_kiser_2021_UTS_MPa": {
+        "CVI_SiC_SiC_I": [
+          440,
+          10
+        ],
+        "CVI_SiC_SiC_II": [
+          357,
+          75
+        ],
+        "PIP_SiC_SiC": [
+          349,
+          84
+        ]
+      },
+      "bhatt_kiser_2021_proportional_limit_MPa": {
+        "CVI_SiC_SiC_I": [
+          110,
+          13
+        ],
+        "CVI_SiC_SiC_II": [
+          128,
+          24
+        ],
+        "PIP_SiC_SiC": [
+          109,
+          12
+        ]
+      },
+      "dicarlo_2004_UTS_20C_MPa": {
+        "HiNicalon_S": 360,
+        "Sylramic": 400,
+        "Sylramic_iBN_system_A": 450,
+        "Sylramic_iBN_system_B": 310
+      },
+      "sources": [
+        "bhatt_kiser2021",
+        "dicarlo2004",
+        "gao2019"
+      ]
+    },
+    "polymer_matrix_unidirectional_laminae_WWFE": {
+      "AS4_3501_6": {
+        "XT_MPa": 1950,
+        "XC_MPa": 1480,
+        "YT_MPa": 48,
+        "YC_MPa": 200,
+        "S12_MPa": 79
+      },
+      "T300_BSL914C": {
+        "XT_MPa": 1500,
+        "XC_MPa": 900,
+        "YT_MPa": 27,
+        "YC_MPa": 200,
+        "S12_MPa": 80
+      },
+      "sources": [
+        "soden1998"
+      ]
+    },
+    "repo_tsai_wu_coefficients": {
+      "F1": 0.0003,
+      "F2": 0.0004,
+      "F11": 5e-06,
+      "F22": 9e-06,
+      "F12": 2.89868e-06,
+      "note": "Implied uniaxial strengths obtained by solving F_i = 1/X_t - 1/X_c and F_ii = 1/(X_t*X_c). No source for these coefficients or for SiC/SiC compressive strengths is cited in the repository."
+    },
+    "sources": [
+      "tsai_wu1971"
+    ]
+  }
+}
