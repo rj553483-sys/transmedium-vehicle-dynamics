@@ -1,5 +1,11 @@
 # Changelog
 
+## Complete Manifest Cataloging — 2026-12-24 (Final Compliance Cleanup)
+
+- `data/manifest.json` now lists **every tracked file** in the repository (33 entries; `data/manifest.json` itself excluded) with SHA-256 and byte size. No file was deleted.
+- Newly catalogued: the four committed `figures/*_vector.svg` (`figure`), canonical and root-level compatibility solvers/verifiers and scripts (`code`, including the previously unreferenced root-level `fsi_acoustic_solver.py`), `references.bib` (`metadata`), and repository documentation, licensing, citation, CI, and dependency files (`documentation`, new tier).
+- `scripts/validate_manifest.py` accepts the new `documentation` tier (plus `archival_draft` / `legacy_config` for consistency) and now fails if any tracked file is missing from the manifest.
+
 ## Compliance Pass — 2026-12-24 (GitHub Repository Compliance Checklist)
 
 - Added Tier 3 Bounding / Null-Result Audit Scope & Status banner and code vs. prose/figures licensing note.
