@@ -63,8 +63,8 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "619018d4f2baad32b746d4c9ada8689c43dead6bfb5e5eb9b59dee19a71bf94c",
-      "bytes": 557,
+      "sha256": "30a8805889a3f31d16bc6ddc0b8052d0424f1edcd0c21f9109b4714d1353b2fd",
+      "bytes": 584,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Git ignore rules."
