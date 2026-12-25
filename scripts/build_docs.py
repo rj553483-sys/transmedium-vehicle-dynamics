@@ -162,7 +162,7 @@ def build_main_manuscript():
     f3 = f"file://{FIG_DIR}/figure3_vector.svg"
     f4 = f"file://{FIG_DIR}/figure4_vector.svg"
     body = f"""
-<span class="meta-id">Transmedium Vehicle Dynamics — v{ver} (First-Principles Remediation)</span>
+<span class="meta-id">Marine DC MHD Propulsion Bounding Audit — v{ver}</span>
 <span class="meta-short">Seawater DC MHD Bounding, Abyssal Hydrostatics &amp; Composite Audit</span>
 <div class="journal-bar">
   <span>Marine Seawater DC MHD Propulsion Bounding &amp; Composite Structural Audit</span>
@@ -260,9 +260,9 @@ def build_supplementary():
     v = compute_live_values()
     ver = v["version"]
     body = f"""
-<span class="meta-id">Supplementary Information — Transmedium Vehicle Dynamics v{ver}</span>
+<span class="meta-id">Supplementary Information — Marine DC MHD Propulsion Bounding Audit v{ver}</span>
 <span class="meta-short">Mass Ledger &amp; Automated Verification Suite</span>
-<div class="journal-bar"><span>Transmedium Vehicle Dynamics — Supplementary Information</span><span>December 24, 2026</span></div>
+<div class="journal-bar"><span>Marine DC MHD Propulsion Bounding &amp; Composite Structural Audit — Supplementary Information</span><span>December 24, 2026</span></div>
 <h1 class="paper-title">Supplementary Information: {v['gross_spec']:,.0f} kg Mass Ledger &amp; Complete Verification Suite</h1>
 <div class="author-block"><strong>Jacob J. Rasmussen</strong> &mdash; Independent Researcher, Wisconsin, USA (ORCID: 0009-0009-7084-6523)</div>
 <h2>S1. {len(v['ledger'])}-Subsystem Mass Allocation Ledger</h2>
@@ -297,9 +297,9 @@ def build_highlights():
     ver = v["version"]
     y, r = v["yam"], v["reb"]
     body = f"""
-<span class="meta-id">Highlights — Transmedium Vehicle Dynamics v{ver}</span>
+<span class="meta-id">Highlights — Marine DC MHD Propulsion Bounding Audit v{ver}</span>
 <span class="meta-short">Research Highlights</span>
-<div class="journal-bar"><span>Transmedium Vehicle Dynamics — Research Highlights</span><span>v{ver}</span></div>
+<div class="journal-bar"><span>Marine DC MHD Propulsion Bounding &amp; Composite Structural Audit — Research Highlights</span><span>v{ver}</span></div>
 <h1 class="paper-title">Research Highlights</h1>
 <div class="author-block"><strong>Marine Seawater DC MHD Propulsion Bounding &amp; Composite Structural Audit ({v['gross_spec']:,.0f} kg Class)</strong> — J. J. Rasmussen</div>
 <ul>
@@ -319,7 +319,7 @@ def build_cover_letter():
     ver = v["version"]
     y = v["yam"]
     body = f"""
-<span class="meta-id">Cover Letter — Transmedium Vehicle Dynamics v{ver}</span>
+<span class="meta-id">Cover Letter — Marine DC MHD Propulsion Bounding Audit v{ver}</span>
 <span class="meta-short">Cover Letter</span>
 <div class="letter-head">
   <strong style="font-size:12pt;color:#0B1F3A;">Jacob J. Rasmussen</strong><br/>

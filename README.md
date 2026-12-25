@@ -1,15 +1,22 @@
 # Transmedium Vehicle Dynamics (`v4.0.0`)
 
+## Scope & Limitations
+
+> **(a) Claim tested:** bounding estimates for a 20,000 kg marine seawater DC MHD propulsion concept (PSS-78 conductivity, 1D Faraday channel benchmarked to Yamato-1), abyssal hydrostatics at 4,000 m, and WWFE AS4/3501-6 Tsai–Wu composite margins, plus the AC inductive seawater MHD null result.  
+> **(b) Not proven:** no 3D CFD/MHD, air–sea transition, supercavitation, slam-load, or aerothermal model is implemented; legacy "transmedium" claims are not substantiated. The GitHub repository slug is retained only for archival continuity.  
+> **(c) Would falsify it:** measured seawater MHD thrust or efficiency outside the 1D Faraday bounds at the stated current, field, and conductivity, or structural test data inconsistent with the reported Tsai–Wu safety factor.  
+
+
 ![Version](https://img.shields.io/badge/version-4.0.0-0F4C81)
 ![Verification](https://img.shields.io/badge/canonical%20suite-13%2F13%20passing-16A34A)
 ![Mass Closure](https://img.shields.io/badge/mass%20closure-100.00%25%20(20%2C000%20kg)-0072B2)
 ![License](https://img.shields.io/badge/license-MIT-4B5563)
 [![CI](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml/badge.svg)](https://github.com/rj553483-sys/transmedium-vehicle-dynamics/actions/workflows/python-test.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25610722.svg)](https://doi.org/10.5281/zenodo.25610722)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23839163.svg)](https://doi.org/10.5281/zenodo.23839163)
 
 > **Scope:** *Marine Seawater DC MHD Propulsion Bounding, AC Inductive Null-Result, Abyssal Hydrostatics, and Composite Structural Audit (20,000 kg Class)*  
 > **Author:** Jacob J. Rasmussen — Independent Researcher, Wisconsin, USA; ORCID: [`0009-0009-7084-6523`](https://orcid.org/0009-0009-7084-6523)  
-> **Archive:** Zenodo version DOI [10.5281/zenodo.25610722](https://doi.org/10.5281/zenodo.25610722) (v4.0.0); Zenodo concept DOI [10.5281/zenodo.23839163](https://doi.org/10.5281/zenodo.23839163) (all versions)  
+> **Archive:** Previous Zenodo version DOI [10.5281/zenodo.25612168](https://doi.org/10.5281/zenodo.25612168) (v4.0.0); Zenodo concept DOI [10.5281/zenodo.23839163](https://doi.org/10.5281/zenodo.23839163) (all versions)  
 > **Release date:** December 24, 2026
 
 ---
@@ -18,7 +25,7 @@
 
 > **Tier 3 — First-Principles 0D/1D Bounding & Null-Result Engineering Audit.** This repository evaluates exact Maxwell seawater electromagnetic diffusion, a 1D Faraday DC conductive seawater MHD channel propulsion model benchmarked against **Yamato-1** (NASA NTRS 19960000249) and **Doss & Geyer (1993)**, compressible abyssal hydrostatics at 4,000 m, and peer-reviewed **WWFE AS4/3501-6** Tsai–Wu composite failure (**Soden, Hinton & Kaddour 1998**). It does **not** implement 3D CFD/MHD, air–sea transition, supercavitation, slam-load, or aerothermal solvers. Legacy "transmedium" and "hypersonic" labels are retained only in the repository name for archival continuity. Data provenance: [`data/manifest.json`](data/manifest.json).
 
-> **Licensing:** Source code (Python, scripts, tests) and configuration files are released under the MIT License ([`LICENSE`](LICENSE)). Manuscript prose, documentation text, and figures are © 2026 Jacob James Rasmussen, all rights reserved.
+> **Licensing:** Source code (Python, scripts, tests) and configuration files are released under the MIT License ([`LICENSE`](LICENSE)). Manuscript prose, documentation text, and figures are licensed under CC BY 4.0 ([`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)).
 
 > **Supersession Notice:** Release v4.0.0 (December 24, 2026) supersedes the earlier positive-design drafts in this repository's history, including the v3.0.0 *AST Submission Package* (October 31, 2026; README title *"Full-Volume Magnetohydrodynamic Trans-Medium Propulsion Dynamics"*) and earlier drafts formatted for Acta Astronautica. Those drafts are retained only in git history for provenance; the current release is scoped strictly as a 20,000 kg marine seawater DC MHD bounding and null-result audit.
 

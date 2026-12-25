@@ -1,5 +1,10 @@
 # Changelog
 
+## v4.0.1 — 2026-12-24 (Batch 2 checklist)
+
+- Renamed manuscript, supplementary, highlights, and cover-letter running headers away from "transmedium" to "Marine DC MHD Propulsion Bounding Audit". Added docs/Marine_DC_MHD_Propulsion_Bounding_Audit.pdf (same bytes as Main_Manuscript.pdf). GitHub repository slug unchanged. Added REPRODUCIBILITY.md, LICENSE-CC-BY-4.0.txt, and a README Scope & Limitations box.
+
+
 ## v4.0.0 — 2026-12-24 (First-Principles Marine MHD, Hydrostatics & Composite Remediation)
 
 ### Fixed & Replaced

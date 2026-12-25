@@ -71,16 +71,16 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "82b7e6d3b0b16af8b544894f6f6024a3d82cab752722a2e8b62704c75f1158e6",
-      "bytes": 8485,
+      "sha256": "458d3bf00aa77d10df3c917d1e5193e7979e990e0814d953785cd94e3ea349d7",
+      "bytes": 8898,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository changelog."
     },
     {
       "path": "CITATION.cff",
-      "sha256": "fbead465b1e1127b69b62b3184657413d33c010346cd8fb50262b8e213347f13",
-      "bytes": 655,
+      "sha256": "c88f5a74ff6224c38406218ccb9e2f026be7a76aa1350b138f399aa4e80d3290",
+      "bytes": 711,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Citation metadata."
@@ -111,8 +111,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "700e78e9d873483a4a5c9be7848513a2403d553d30b19dbe7754d3973373fe85",
-      "bytes": 8309,
+      "sha256": "c1781542f4938daef05135f3f6435126dbd22405092a7eb848c8ddf9f17509f4",
+      "bytes": 9146,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
       "description": "Repository README."
@@ -167,7 +167,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "7dbe1d142a487e16478e4f3b3e1c8800139fbeaa34711b9579c8c4e6193fa66d",
+      "sha256": "7ed665a482655db75093863d0adff54abacec08fa11a7aecdefaed058f8b0b01",
       "bytes": 655,
       "dataset_version": "repository metadata",
       "data_tier": "documentation",
@@ -199,8 +199,8 @@
     },
     {
       "path": "scripts/build_docs.py",
-      "sha256": "d3751854bf3191e69a611353948d0fe02cba62f885d94169957b50b2d052b15d",
-      "bytes": 29774,
+      "sha256": "cc80efa5cd04c873ddfb55dd03fe5c3c5310cf3475f1c01814c13f8ce60f20ab",
+      "bytes": 29863,
       "dataset_version": "v4.0.0",
       "data_tier": "code",
       "description": "PDF deliverable builder: computes every reported value at build time from the live v4.0.0 solver APIs and embeds the regenerated v4.0.0 figures."
@@ -223,7 +223,7 @@
     },
     {
       "path": "src/__init__.py",
-      "sha256": "e89cb3454eaf336ca72abbab6e34534e74f986feba766a51382ebe6512667ed8",
+      "sha256": "cb4933272e111e8e61b6833a986f2586199a359d6587fa6b3f61ac196b246c2b",
       "bytes": 126,
       "dataset_version": "package marker",
       "data_tier": "code",
@@ -327,8 +327,8 @@
     },
     {
       "path": "docs/Main_Manuscript.pdf",
-      "sha256": "af49cd32ab8a29ea31af18e7beee73f4586483cd3f10c44f3ad7649686f11716",
-      "bytes": 151153,
+      "sha256": "cab630be2318cb74cbaae8b3aafb3b3f67e73b311811b56b1181c0ecf4e3639d",
+      "bytes": 151187,
       "dataset_version": "1.0.0",
       "data_tier": "documentation",
       "description": "Compiled main manuscript PDF with 4 embedded vector figures"

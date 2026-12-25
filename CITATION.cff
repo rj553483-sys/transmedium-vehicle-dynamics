@@ -4,16 +4,17 @@ authors:
   - family-names: "Rasmussen"
     given-names: "Jacob James"
     orcid: "https://orcid.org/0009-0009-7084-6523"
+    affiliation: "Independent Researcher, Wisconsin, USA"
 title: "transmedium-vehicle-dynamics"
-version: "4.0.0"
+version: "4.0.1"
 date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/rj553483-sys/transmedium-vehicle-dynamics"
-doi: "10.5281/zenodo.25610722"
+doi: "10.5281/zenodo.23839163"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25610722"
-    description: "Zenodo archive of version 4.0.0 (this version)"
+    value: "10.5281/zenodo.25612168"
+    description: "Zenodo archive of the previous version 4.0.0"
   - type: doi
     value: "10.5281/zenodo.23839163"
     description: "Zenodo concept DOI (all versions)"
